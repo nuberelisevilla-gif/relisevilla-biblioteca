@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T18:21:38.438Z",
+  "actualizado": "2026-11-29T18:36:36.101Z",
   "recursos": [
     {
       "titulo": "Sopa de letras Navidad",
@@ -260,6 +260,20 @@
       "herramienta": "Genially",
       "enlace": "https://view.genially.com/675f0623a112a4b6e6841ca9",
       "portada": "https://genially-thumbnails.genially.com/675f0623a112a4b6e6841ca9.png?ts=1734303742764"
+    },
+    {
+      "titulo": "Kahoot Navideño. Vivir la Navidad",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria",
+        "Secundaria"
+      ],
+      "herramienta": "Kahoot",
+      "enlace": "https://create.kahoot.it/share/vivir-la-navidad-2024/95404a3d-4f54-4ccd-944c-31f189226513",
+      "portada": ""
     }
   ]
 }
