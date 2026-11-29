@@ -2299,7 +2299,9 @@
     "fechaIncorporacion": 1795469985622,
     "colaborador": "@reyes_de_reli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Actividades y Juegos"
     ]
   },
   {
@@ -2384,7 +2386,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -2411,7 +2415,9 @@
     "fechaIncorporacion": 1795854285500,
     "colaborador": "@maestraarc",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -2424,7 +2430,10 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Adviento",
+      "Actividades y Juegos",
+      "Celebraciones y tradiciones"
     ]
   },
   {
@@ -2521,7 +2530,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Reyes Magos y epifanía"
     ]
   },
   {
@@ -2548,7 +2559,9 @@
     "fechaIncorporacion": 1795436405846,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Reyes Magos y epifanía"
     ]
   },
   {
@@ -2575,7 +2588,10 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Adviento",
+      "Actividades y Juegos",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -2588,7 +2604,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Actividades y Juegos"
     ]
   },
   {
@@ -2615,7 +2633,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Adviento",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -2628,7 +2648,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Adviento",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -2682,7 +2704,10 @@
     "fechaIncorporacion": 1795543786846,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración",
+      "Celebraciones y tradiciones"
     ]
   },
   {
@@ -2737,7 +2762,10 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración",
+      "Celebraciones y tradiciones"
     ]
   },
   {
@@ -2764,7 +2792,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -2846,7 +2876,10 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Actividades y Juegos",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -2893,6 +2926,45 @@
     ]
   },
   {
+    "id": "1gWNvDLLEtE786-ObFolA7dPejprAgTyb",
+    "nombre": "La-Inmaculada-Secundaria_Mesa-de-trabajo-1-1086x1536.png",
+    "categoria": "Material de colaboradores",
+    "ruta": "Material de colaboradores / Inmaculada Concepción",
+    "tipo": "image/png",
+    "url": "https://drive.google.com/file/d/1gWNvDLLEtE786-ObFolA7dPejprAgTyb/view?usp=drivesdk",
+    "fechaIncorporacion": 1795976686876,
+    "colaborador": "@a._manzano",
+    "categorias": [
+      "Material de colaboradores"
+    ]
+  },
+  {
+    "id": "1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP",
+    "nombre": "La-Inmaculada-Secundaria-02-1.jpg",
+    "categoria": "Material de colaboradores",
+    "ruta": "Material de colaboradores / Inmaculada Concepción",
+    "tipo": "image/jpeg",
+    "url": "https://drive.google.com/file/d/1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP/view?usp=drivesdk",
+    "fechaIncorporacion": 1795976686876,
+    "colaborador": "@a._manzano",
+    "categorias": [
+      "Material de colaboradores"
+    ]
+  },
+  {
+    "id": "1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq",
+    "nombre": "La-Inmaculada-Secundaria-03.jpg",
+    "categoria": "Material de colaboradores",
+    "ruta": "Material de colaboradores / Inmaculada Concepción",
+    "tipo": "image/jpeg",
+    "url": "https://drive.google.com/file/d/1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq/view?usp=drivesdk",
+    "fechaIncorporacion": 1795976686876,
+    "colaborador": "@a._manzano",
+    "categorias": [
+      "Material de colaboradores"
+    ]
+  },
+  {
     "id": "11G5h3iKkIpWj0J9TFK2ohOpASt-0nJzZ",
     "nombre": "LINCES.pdf",
     "categoria": "Material de colaboradores",
@@ -2902,7 +2974,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Actividades y Juegos"
     ]
   },
   {
@@ -2915,7 +2989,8 @@
     "fechaIncorporacion": 1795469985622,
     "colaborador": "@belen_reli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad"
     ]
   },
   {
@@ -2928,7 +3003,11 @@
     "fechaIncorporacion": 1795473585717,
     "colaborador": "@maestraarc",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Actividades y Juegos",
+      "Celebraciones y tradiciones",
+      "Material variado"
     ]
   },
   {
@@ -2970,7 +3049,10 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración",
+      "Celebraciones y tradiciones"
     ]
   },
   {
@@ -3026,7 +3108,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Actividades y Juegos"
     ]
   },
   {
@@ -3039,7 +3123,9 @@
     "fechaIncorporacion": 1795551886593,
     "colaborador": "@anac.reli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración"
     ]
   },
   {
@@ -3348,7 +3434,11 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Navidad",
+      "Manualidades y Decoración",
+      "Celebraciones y tradiciones",
+      "Material variado"
     ]
   },
   {
@@ -3375,7 +3465,9 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Material de colaboradores",
+      "Adviento",
+      "Celebraciones y tradiciones"
     ]
   }
 ]
