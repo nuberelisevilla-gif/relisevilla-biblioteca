@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T18:06:35.014Z",
+  "actualizado": "2026-11-29T18:21:38.438Z",
   "recursos": [
     {
       "titulo": "Sopa de letras Navidad",
@@ -195,6 +195,71 @@
       "herramienta": "Educaplay",
       "enlace": "https://es.educaplay.com/recursos-educativos/13708411-que_sabes_de_la_navidad.html",
       "portada": "https://cloud.educaplay.com/r/img/og-image.webp"
+    },
+    {
+      "titulo": "El Sí de María y el Dogma de la Inmaculada Concepción",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Inmaculada Concepción",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Kahoot",
+      "enlace": "https://create.kahoot.it/share/el-si-de-maria-y-el-dogma-de-la-inmaculada-concepcion/d5e48c4f-7e14-4091-abc9-2996c61b5f4c",
+      "portada": ""
+    },
+    {
+      "titulo": "El sí de María y el dogma de la Inmaculada. SECUNDARIA",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Inmaculada Concepción",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Blooket",
+      "enlace": "https://dashboard.blooket.com/set/69235e1077d2500f1bd826c9",
+      "portada": ""
+    },
+    {
+      "titulo": "El Sí de María y el dogma de la Inmaculada",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Inmaculada Concepción",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Baamboozle",
+      "enlace": "https://www.baamboozle.com/game/3872309",
+      "portada": ""
+    },
+    {
+      "titulo": "Genially Navidad Primaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/67600ee2a13869ff827f479c",
+      "portada": "https://genially-thumbnails.genially.com/67600ee2a13869ff827f479c.png?ts=1734378145593"
+    },
+    {
+      "titulo": "Genially Navidad Secundaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/675f0623a112a4b6e6841ca9",
+      "portada": "https://genially-thumbnails.genially.com/675f0623a112a4b6e6841ca9.png?ts=1734303742764"
     }
   ]
 }
