@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T20:51:36.671Z",
+  "actualizado": "2026-11-29T21:06:40.419Z",
   "recursos": [
     {
       "titulo": "Sopa de letras Navidad",
@@ -274,6 +274,84 @@
       "herramienta": "Kahoot",
       "enlace": "https://create.kahoot.it/share/vivir-la-navidad-2024/95404a3d-4f54-4ccd-944c-31f189226513",
       "portada": ""
+    },
+    {
+      "titulo": "La Historia más maravillosa, La Navidad",
+      "autor": "@anac.reli",
+      "compartidoPor": "@anac.reli",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/692ca63fdcc8c7d5cd115563",
+      "portada": "https://genially-thumbnails.genially.com/692ca63fdcc8c7d5cd115563.png?ts=1765740994527"
+    },
+    {
+      "titulo": "La Historia mas maravillosa II Navidad",
+      "autor": "@anac.reli",
+      "compartidoPor": "@anac.reli",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/618821805f4f790e05f3cc0e",
+      "portada": "https://genially-thumbnails.genially.com/618821805f4f790e05f3cc0e.png?ts=1764701803515"
+    },
+    {
+      "titulo": "Se armó el belén con Bo",
+      "autor": "@anac.reli",
+      "compartidoPor": "@anac.reli",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/66e0c09b6bd4560f6d126bf2",
+      "portada": "https://genially-thumbnails.genially.com/66e0c09b6bd4560f6d126bf2.png?ts=1733935049773"
+    },
+    {
+      "titulo": "Se armó el Belén con Bo - Primer ciclo",
+      "autor": "@anac.reli",
+      "compartidoPor": "@anac.reli",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/6759c6af82d1af5657b97a18",
+      "portada": "https://genially-thumbnails.genially.com/6759c6af82d1af5657b97a18.png?ts=1734285137669"
+    },
+    {
+      "titulo": "Quiz Adviento",
+      "autor": "@anac.reli",
+      "compartidoPor": "@anac.reli",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/61976ea0c89ea20de2dd4658",
+      "portada": "https://thumbnails.genially.com/5ec55e91957bb862e3c6943a/screenshots/d925dd9c-d435-4af7-a63b-5c8eb3638727.jpg"
+    },
+    {
+      "titulo": "Lince de Navidad",
+      "autor": "@anac.reli",
+      "compartidoPor": "@anac.reli",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/61ae3008ddff6e0dfa6cfb35",
+      "portada": "https://thumbnails.genially.com/5ec55e91957bb862e3c6943a/screenshots/bdb3c09e-2d43-48a2-8a0e-7d3daaa949ed.jpg"
     }
   ]
 }
