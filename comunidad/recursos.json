@@ -6,7 +6,35 @@
       "blog": "www.edelvivesinout.com/que-corona-tu-eliges",
       "whatsapp": "",
       "avatar": "https://drive.google.com/thumbnail?id=1bH75GGo2s-5p1OFnTLPNLWTNsNNJNfPW&sz=w400",
-      "materiales": []
+      "materiales": [
+        {
+          "nombre": "La-Inmaculada-Secundaria-03.jpg",
+          "url": "https://drive.google.com/file/d/1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq&sz=w700",
+          "tipo": "image/jpeg",
+          "fechaOrden": 1795976689437,
+          "fecha": "29/11/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "La-Inmaculada-Secundaria_Mesa-de-trabajo-1-1086x1536.png",
+          "url": "https://drive.google.com/file/d/1gWNvDLLEtE786-ObFolA7dPejprAgTyb/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1gWNvDLLEtE786-ObFolA7dPejprAgTyb&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1795976686905,
+          "fecha": "29/11/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "La-Inmaculada-Secundaria-02-1.jpg",
+          "url": "https://drive.google.com/file/d/1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP&sz=w700",
+          "tipo": "image/jpeg",
+          "fechaOrden": 1795976684249,
+          "fecha": "29/11/2026",
+          "nuevo": true
+        }
+      ]
     },
     {
       "nombre": "@anac.reli",
@@ -1001,6 +1029,39 @@
   ],
   "novedades": [
     {
+      "nombre": "La-Inmaculada-Secundaria-03.jpg",
+      "url": "https://drive.google.com/file/d/1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq&sz=w700",
+      "tipo": "image/jpeg",
+      "fechaOrden": 1795976689437,
+      "fecha": "29/11/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "La-Inmaculada-Secundaria_Mesa-de-trabajo-1-1086x1536.png",
+      "url": "https://drive.google.com/file/d/1gWNvDLLEtE786-ObFolA7dPejprAgTyb/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1gWNvDLLEtE786-ObFolA7dPejprAgTyb&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1795976686905,
+      "fecha": "29/11/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "La-Inmaculada-Secundaria-02-1.jpg",
+      "url": "https://drive.google.com/file/d/1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP&sz=w700",
+      "tipo": "image/jpeg",
+      "fechaOrden": 1795976684249,
+      "fecha": "29/11/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
       "nombre": "Adviento 2026.pdf",
       "url": "https://drive.google.com/file/d/1e8LfD_ynbWcQ2fwoOIH9oknChzsMK1um/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1e8LfD_ynbWcQ2fwoOIH9oknChzsMK1um&sz=w700",
@@ -1094,39 +1155,6 @@
       "miniatura": "https://drive.google.com/thumbnail?id=1RvcDQOqXgr7IgvYqaEBsVPxZZGBYKrMH&sz=w700",
       "tipo": "application/pdf",
       "fechaOrden": 1795798023624,
-      "fecha": "27/11/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 2ºEP (2).pdf",
-      "url": "https://drive.google.com/file/d/1DzpEwGFWe-f5caJWWZEhgn2TR3ubNE_8/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1DzpEwGFWe-f5caJWWZEhgn2TR3ubNE_8&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795798023503,
-      "fecha": "27/11/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 2ºEP BN.pdf",
-      "url": "https://drive.google.com/file/d/1Gso6MnT-883U6gosJYmUsWxvYWuS6LAQ/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1Gso6MnT-883U6gosJYmUsWxvYWuS6LAQ&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795798023478,
-      "fecha": "27/11/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 1º EP BN.pdf",
-      "url": "https://drive.google.com/file/d/1DyjkMZ2H5jow_stvmkKZ9VXIS0jUNKea/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1DyjkMZ2H5jow_stvmkKZ9VXIS0jUNKea&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795798023432,
       "fecha": "27/11/2026",
       "nuevo": true,
       "autora": "@relianaherrainz",
