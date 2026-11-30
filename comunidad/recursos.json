@@ -260,6 +260,15 @@
       "avatar": "https://drive.google.com/thumbnail?id=1Np5V3cYFEy_SLUeYq-ivxXzoc2mg78xq&sz=w400",
       "materiales": [
         {
+          "nombre": "3 AÑOS ADVIENTO BN.pdf",
+          "url": "https://drive.google.com/file/d/10giIFeAE87S013UN3p9B3FnyNUEGENSv/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=10giIFeAE87S013UN3p9B3FnyNUEGENSv&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796067237563,
+          "fecha": "30/11/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "REPASO MI NAVIDAD 6ºEP.pdf",
           "url": "https://drive.google.com/file/d/1F3nkkEbfJhSHbqjAVLdQawnowJ3QYmKI/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1F3nkkEbfJhSHbqjAVLdQawnowJ3QYmKI&sz=w700",
@@ -1056,6 +1065,17 @@
   ],
   "novedades": [
     {
+      "nombre": "3 AÑOS ADVIENTO BN.pdf",
+      "url": "https://drive.google.com/file/d/10giIFeAE87S013UN3p9B3FnyNUEGENSv/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=10giIFeAE87S013UN3p9B3FnyNUEGENSv&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796067237563,
+      "fecha": "30/11/2026",
+      "nuevo": true,
+      "autora": "@relianaherrainz",
+      "instagram": ""
+    },
+    {
       "nombre": "Adviento primer ciclo repasar y colorear.pdf",
       "url": "https://drive.google.com/file/d/1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i&sz=w700",
@@ -1175,17 +1195,6 @@
       "nuevo": true,
       "autora": "@anac.reli",
       "instagram": "https://www.instagram.com/anac.reli/"
-    },
-    {
-      "nombre": "dijiste Sí.pdf",
-      "url": "https://drive.google.com/file/d/146mbaXy4T0MATRZN0p7AbLnlzlXyKIij/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=146mbaXy4T0MATRZN0p7AbLnlzlXyKIij&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795877767423,
-      "fecha": "28/11/2026",
-      "nuevo": true,
-      "autora": "@welenyreli",
-      "instagram": "https://www.instagram.com/welenyreli/"
     }
   ]
 }
