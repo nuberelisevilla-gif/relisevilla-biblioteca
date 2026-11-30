@@ -152,6 +152,24 @@
       "avatar": "https://drive.google.com/thumbnail?id=1NRdZOOGRUbrVqghoUI9Xn_coAcUCxlll&sz=w400",
       "materiales": [
         {
+          "nombre": "La caja de la navidad",
+          "url": "https://drive.google.com/file/d/1dfFgqwhST0HLbw2l4a48AB-JoH8Mwg0L/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1dfFgqwhST0HLbw2l4a48AB-JoH8Mwg0L&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796054241373,
+          "fecha": "30/11/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "Decora_las_barbas_de_los_Reyes_Magos.pdf",
+          "url": "https://drive.google.com/file/d/1V6zzQsg968xfCSn-aK1ZolJYrrciDKkp/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1V6zzQsg968xfCSn-aK1ZolJYrrciDKkp&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796054159335,
+          "fecha": "30/11/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "Bordes pizarra.pdf",
           "url": "https://drive.google.com/file/d/1Lux3x9rVvTtGD_GC64CBqtSKqAwQdGmb/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1Lux3x9rVvTtGD_GC64CBqtSKqAwQdGmb&sz=w700",
@@ -466,6 +484,15 @@
       "whatsapp": "",
       "avatar": "https://drive.google.com/thumbnail?id=1ZLKrvYnoFotin2XbFoszBo-YisRE_fF4&sz=w400",
       "materiales": [
+        {
+          "nombre": "Adviento primer ciclo repasar y colorear.pdf",
+          "url": "https://drive.google.com/file/d/1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796054343560,
+          "fecha": "30/11/2026",
+          "nuevo": true
+        },
         {
           "nombre": "CALENDARIO DE ADVIENTO ESTRELLAS MARIA.png",
           "url": "https://drive.google.com/file/d/1JaLQyfAV-CEkBybbUMgCBrY1iI88H9M2/view?usp=drivesdk",
@@ -1029,6 +1056,39 @@
   ],
   "novedades": [
     {
+      "nombre": "Adviento primer ciclo repasar y colorear.pdf",
+      "url": "https://drive.google.com/file/d/1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796054343560,
+      "fecha": "30/11/2026",
+      "nuevo": true,
+      "autora": "@reyes_de_reli",
+      "instagram": "https://www.instagram.com/reyes_de_reli/"
+    },
+    {
+      "nombre": "La caja de la navidad",
+      "url": "https://drive.google.com/file/d/1dfFgqwhST0HLbw2l4a48AB-JoH8Mwg0L/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1dfFgqwhST0HLbw2l4a48AB-JoH8Mwg0L&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796054241373,
+      "fecha": "30/11/2026",
+      "nuevo": true,
+      "autora": "@maestraarc",
+      "instagram": "https://www.instagram.com/maestraarc/"
+    },
+    {
+      "nombre": "Decora_las_barbas_de_los_Reyes_Magos.pdf",
+      "url": "https://drive.google.com/file/d/1V6zzQsg968xfCSn-aK1ZolJYrrciDKkp/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1V6zzQsg968xfCSn-aK1ZolJYrrciDKkp&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796054159335,
+      "fecha": "30/11/2026",
+      "nuevo": true,
+      "autora": "@maestraarc",
+      "instagram": "https://www.instagram.com/maestraarc/"
+    },
+    {
       "nombre": "La-Inmaculada-Secundaria-03.jpg",
       "url": "https://drive.google.com/file/d/1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq&sz=w700",
@@ -1126,39 +1186,6 @@
       "nuevo": true,
       "autora": "@welenyreli",
       "instagram": "https://www.instagram.com/welenyreli/"
-    },
-    {
-      "nombre": "Bordes pizarra.pdf",
-      "url": "https://drive.google.com/file/d/1Lux3x9rVvTtGD_GC64CBqtSKqAwQdGmb/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1Lux3x9rVvTtGD_GC64CBqtSKqAwQdGmb&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795853873830,
-      "fecha": "28/11/2026",
-      "nuevo": true,
-      "autora": "@maestraarc",
-      "instagram": "https://www.instagram.com/maestraarc/"
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 6ºEP.pdf",
-      "url": "https://drive.google.com/file/d/1F3nkkEbfJhSHbqjAVLdQawnowJ3QYmKI/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1F3nkkEbfJhSHbqjAVLdQawnowJ3QYmKI&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795798023798,
-      "fecha": "27/11/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 3ºEP.pdf",
-      "url": "https://drive.google.com/file/d/1RvcDQOqXgr7IgvYqaEBsVPxZZGBYKrMH/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1RvcDQOqXgr7IgvYqaEBsVPxZZGBYKrMH&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795798023624,
-      "fecha": "27/11/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
     }
   ]
 }
