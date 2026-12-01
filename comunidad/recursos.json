@@ -260,6 +260,60 @@
       "avatar": "https://drive.google.com/thumbnail?id=1Np5V3cYFEy_SLUeYq-ivxXzoc2mg78xq&sz=w400",
       "materiales": [
         {
+          "nombre": "REPASO MI NAVIDAD 5 AÑOS BN.pdf",
+          "url": "https://drive.google.com/file/d/1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796164522957,
+          "fecha": "01/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "REPASO MI NAVIDAD 5 AÑOS (1).pdf",
+          "url": "https://drive.google.com/file/d/1yiS9UkIcTyL9sWzS5ypFQcK04wsU5kFE/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1yiS9UkIcTyL9sWzS5ypFQcK04wsU5kFE&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796164522166,
+          "fecha": "01/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "REPASO MI NAVIDAD 4 AÑOS .pdf",
+          "url": "https://drive.google.com/file/d/1PpargerG21j8VT7DyubWumI4UiiK_AvM/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1PpargerG21j8VT7DyubWumI4UiiK_AvM&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796164475234,
+          "fecha": "01/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "REPASO MI NAVIDAD 4 AÑOS BN .pdf",
+          "url": "https://drive.google.com/file/d/1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796164473446,
+          "fecha": "01/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "REPASO MI NAVIDAD 3 AÑOS BN.pdf",
+          "url": "https://drive.google.com/file/d/1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796164458070,
+          "fecha": "01/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "REPASO MI NAVIDAD 3 AÑOS (1).pdf",
+          "url": "https://drive.google.com/file/d/1hB_pl8IWR8a6sDy4k7aJeNXb6Ngmtfpg/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1hB_pl8IWR8a6sDy4k7aJeNXb6Ngmtfpg&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796164457622,
+          "fecha": "01/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "3 AÑOS ADVIENTO BN.pdf",
           "url": "https://drive.google.com/file/d/10giIFeAE87S013UN3p9B3FnyNUEGENSv/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=10giIFeAE87S013UN3p9B3FnyNUEGENSv&sz=w700",
@@ -1074,6 +1128,72 @@
   ],
   "novedades": [
     {
+      "nombre": "REPASO MI NAVIDAD 5 AÑOS BN.pdf",
+      "url": "https://drive.google.com/file/d/1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796164522957,
+      "fecha": "01/12/2026",
+      "nuevo": true,
+      "autora": "@relianaherrainz",
+      "instagram": ""
+    },
+    {
+      "nombre": "REPASO MI NAVIDAD 5 AÑOS (1).pdf",
+      "url": "https://drive.google.com/file/d/1yiS9UkIcTyL9sWzS5ypFQcK04wsU5kFE/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1yiS9UkIcTyL9sWzS5ypFQcK04wsU5kFE&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796164522166,
+      "fecha": "01/12/2026",
+      "nuevo": true,
+      "autora": "@relianaherrainz",
+      "instagram": ""
+    },
+    {
+      "nombre": "REPASO MI NAVIDAD 4 AÑOS .pdf",
+      "url": "https://drive.google.com/file/d/1PpargerG21j8VT7DyubWumI4UiiK_AvM/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1PpargerG21j8VT7DyubWumI4UiiK_AvM&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796164475234,
+      "fecha": "01/12/2026",
+      "nuevo": true,
+      "autora": "@relianaherrainz",
+      "instagram": ""
+    },
+    {
+      "nombre": "REPASO MI NAVIDAD 4 AÑOS BN .pdf",
+      "url": "https://drive.google.com/file/d/1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796164473446,
+      "fecha": "01/12/2026",
+      "nuevo": true,
+      "autora": "@relianaherrainz",
+      "instagram": ""
+    },
+    {
+      "nombre": "REPASO MI NAVIDAD 3 AÑOS BN.pdf",
+      "url": "https://drive.google.com/file/d/1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796164458070,
+      "fecha": "01/12/2026",
+      "nuevo": true,
+      "autora": "@relianaherrainz",
+      "instagram": ""
+    },
+    {
+      "nombre": "REPASO MI NAVIDAD 3 AÑOS (1).pdf",
+      "url": "https://drive.google.com/file/d/1hB_pl8IWR8a6sDy4k7aJeNXb6Ngmtfpg/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1hB_pl8IWR8a6sDy4k7aJeNXb6Ngmtfpg&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796164457622,
+      "fecha": "01/12/2026",
+      "nuevo": true,
+      "autora": "@relianaherrainz",
+      "instagram": ""
+    },
+    {
       "nombre": "Colorea con números.pdf",
       "url": "https://drive.google.com/file/d/1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR&sz=w700",
@@ -1138,72 +1258,6 @@
       "nuevo": true,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
-    },
-    {
-      "nombre": "La-Inmaculada-Secundaria_Mesa-de-trabajo-1-1086x1536.png",
-      "url": "https://drive.google.com/file/d/1gWNvDLLEtE786-ObFolA7dPejprAgTyb/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1gWNvDLLEtE786-ObFolA7dPejprAgTyb&sz=w700",
-      "tipo": "image/png",
-      "fechaOrden": 1795976686905,
-      "fecha": "29/11/2026",
-      "nuevo": true,
-      "autora": "@a._manzano",
-      "instagram": "https://www.instagram.com/a._manzano/"
-    },
-    {
-      "nombre": "La-Inmaculada-Secundaria-02-1.jpg",
-      "url": "https://drive.google.com/file/d/1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP&sz=w700",
-      "tipo": "image/jpeg",
-      "fechaOrden": 1795976684249,
-      "fecha": "29/11/2026",
-      "nuevo": true,
-      "autora": "@a._manzano",
-      "instagram": "https://www.instagram.com/a._manzano/"
-    },
-    {
-      "nombre": "Adviento 2026.pdf",
-      "url": "https://drive.google.com/file/d/1e8LfD_ynbWcQ2fwoOIH9oknChzsMK1um/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1e8LfD_ynbWcQ2fwoOIH9oknChzsMK1um&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795895256334,
-      "fecha": "28/11/2026",
-      "nuevo": true,
-      "autora": "@anac.reli",
-      "instagram": "https://www.instagram.com/anac.reli/"
-    },
-    {
-      "nombre": "estrellas copo2.pdf",
-      "url": "https://drive.google.com/file/d/1SJhLxEsAheSTwmD1Jdeb0-nUMv5cilqk/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1SJhLxEsAheSTwmD1Jdeb0-nUMv5cilqk&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795895253736,
-      "fecha": "28/11/2026",
-      "nuevo": true,
-      "autora": "@anac.reli",
-      "instagram": "https://www.instagram.com/anac.reli/"
-    },
-    {
-      "nombre": "Cartel Navidad A4.pdf",
-      "url": "https://drive.google.com/file/d/1VJn3z-DrK2Hh25TBGua-fM3uIayPPrzR/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1VJn3z-DrK2Hh25TBGua-fM3uIayPPrzR&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795895248615,
-      "fecha": "28/11/2026",
-      "nuevo": true,
-      "autora": "@anac.reli",
-      "instagram": "https://www.instagram.com/anac.reli/"
-    },
-    {
-      "nombre": "ESTRELLAS DECORACIÓN.pdf.pdf",
-      "url": "https://drive.google.com/file/d/1uMMFLdjpqQKk_2rZQUCnPQ_UiQRDraoQ/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1uMMFLdjpqQKk_2rZQUCnPQ_UiQRDraoQ&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795895245749,
-      "fecha": "28/11/2026",
-      "nuevo": true,
-      "autora": "@anac.reli",
-      "instagram": "https://www.instagram.com/anac.reli/"
     }
   ]
 }
