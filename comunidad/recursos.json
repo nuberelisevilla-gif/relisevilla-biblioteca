@@ -593,6 +593,15 @@
       "avatar": "https://drive.google.com/thumbnail?id=1uT-aro4agnP0gidR3Zp7glJ-yE6rvsQa&sz=w400",
       "materiales": [
         {
+          "nombre": "Colorea con números.pdf",
+          "url": "https://drive.google.com/file/d/1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796112507563,
+          "fecha": "01/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "dijiste Sí.pdf",
           "url": "https://drive.google.com/file/d/146mbaXy4T0MATRZN0p7AbLnlzlXyKIij/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=146mbaXy4T0MATRZN0p7AbLnlzlXyKIij&sz=w700",
@@ -1065,6 +1074,17 @@
   ],
   "novedades": [
     {
+      "nombre": "Colorea con números.pdf",
+      "url": "https://drive.google.com/file/d/1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796112507563,
+      "fecha": "01/12/2026",
+      "nuevo": true,
+      "autora": "@welenyreli",
+      "instagram": "https://www.instagram.com/welenyreli/"
+    },
+    {
       "nombre": "3 AÑOS ADVIENTO BN.pdf",
       "url": "https://drive.google.com/file/d/10giIFeAE87S013UN3p9B3FnyNUEGENSv/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=10giIFeAE87S013UN3p9B3FnyNUEGENSv&sz=w700",
@@ -1180,17 +1200,6 @@
       "miniatura": "https://drive.google.com/thumbnail?id=1uMMFLdjpqQKk_2rZQUCnPQ_UiQRDraoQ&sz=w700",
       "tipo": "application/pdf",
       "fechaOrden": 1795895245749,
-      "fecha": "28/11/2026",
-      "nuevo": true,
-      "autora": "@anac.reli",
-      "instagram": "https://www.instagram.com/anac.reli/"
-    },
-    {
-      "nombre": "Aprendemos palabras en reli.pdf.pdf",
-      "url": "https://drive.google.com/file/d/1Rj_1rKezZTanAnLG5tEiNkOYQWuG3ND2/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1Rj_1rKezZTanAnLG5tEiNkOYQWuG3ND2&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1795895118690,
       "fecha": "28/11/2026",
       "nuevo": true,
       "autora": "@anac.reli",
