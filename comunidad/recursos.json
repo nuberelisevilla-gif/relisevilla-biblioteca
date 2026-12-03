@@ -215,6 +215,33 @@
       "avatar": "https://drive.google.com/thumbnail?id=1Ak0-I5xtahuJarVvcCxj2kVLkQWjK6Yd&sz=w400",
       "materiales": [
         {
+          "nombre": "BELEN FLAMENCO PRO.pdf",
+          "url": "https://drive.google.com/file/d/1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796335218914,
+          "fecha": "03/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "BELEN FLAMENCO PERSONAJES PRINCIPALES.pdf",
+          "url": "https://drive.google.com/file/d/1sbzg-yYxyzKdT0nmF0PFevjQabUqJXWO/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1sbzg-yYxyzKdT0nmF0PFevjQabUqJXWO&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796335215551,
+          "fecha": "03/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "BELEN FLAMENCO PERSONAJES SECUNDARIOS.pdf",
+          "url": "https://drive.google.com/file/d/1BvAbpnDI8XMLSbqhbdlt0CoMRUqUqCGL/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1BvAbpnDI8XMLSbqhbdlt0CoMRUqUqCGL&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796335213152,
+          "fecha": "03/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "TAPETE NAVIDAD 01.pdf",
           "url": "https://drive.google.com/file/d/1FQ04jGvuREeYt2RlMr2YbSFueMrd_ItO/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1FQ04jGvuREeYt2RlMr2YbSFueMrd_ItO&sz=w700",
@@ -1128,6 +1155,39 @@
   ],
   "novedades": [
     {
+      "nombre": "BELEN FLAMENCO PRO.pdf",
+      "url": "https://drive.google.com/file/d/1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796335218914,
+      "fecha": "03/12/2026",
+      "nuevo": true,
+      "autora": "@profereli94",
+      "instagram": "https://www.instagram.com/profereli94/"
+    },
+    {
+      "nombre": "BELEN FLAMENCO PERSONAJES PRINCIPALES.pdf",
+      "url": "https://drive.google.com/file/d/1sbzg-yYxyzKdT0nmF0PFevjQabUqJXWO/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1sbzg-yYxyzKdT0nmF0PFevjQabUqJXWO&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796335215551,
+      "fecha": "03/12/2026",
+      "nuevo": true,
+      "autora": "@profereli94",
+      "instagram": "https://www.instagram.com/profereli94/"
+    },
+    {
+      "nombre": "BELEN FLAMENCO PERSONAJES SECUNDARIOS.pdf",
+      "url": "https://drive.google.com/file/d/1BvAbpnDI8XMLSbqhbdlt0CoMRUqUqCGL/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1BvAbpnDI8XMLSbqhbdlt0CoMRUqUqCGL&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796335213152,
+      "fecha": "03/12/2026",
+      "nuevo": true,
+      "autora": "@profereli94",
+      "instagram": "https://www.instagram.com/profereli94/"
+    },
+    {
       "nombre": "REPASO MI NAVIDAD 5 AÑOS BN.pdf",
       "url": "https://drive.google.com/file/d/1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU&sz=w700",
@@ -1225,39 +1285,6 @@
       "nuevo": true,
       "autora": "@reyes_de_reli",
       "instagram": "https://www.instagram.com/reyes_de_reli/"
-    },
-    {
-      "nombre": "La caja de la navidad",
-      "url": "https://drive.google.com/file/d/1dfFgqwhST0HLbw2l4a48AB-JoH8Mwg0L/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1dfFgqwhST0HLbw2l4a48AB-JoH8Mwg0L&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796054241373,
-      "fecha": "30/11/2026",
-      "nuevo": true,
-      "autora": "@maestraarc",
-      "instagram": "https://www.instagram.com/maestraarc/"
-    },
-    {
-      "nombre": "Decora_las_barbas_de_los_Reyes_Magos.pdf",
-      "url": "https://drive.google.com/file/d/1V6zzQsg968xfCSn-aK1ZolJYrrciDKkp/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1V6zzQsg968xfCSn-aK1ZolJYrrciDKkp&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796054159335,
-      "fecha": "30/11/2026",
-      "nuevo": true,
-      "autora": "@maestraarc",
-      "instagram": "https://www.instagram.com/maestraarc/"
-    },
-    {
-      "nombre": "La-Inmaculada-Secundaria-03.jpg",
-      "url": "https://drive.google.com/file/d/1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq&sz=w700",
-      "tipo": "image/jpeg",
-      "fechaOrden": 1795976689437,
-      "fecha": "29/11/2026",
-      "nuevo": true,
-      "autora": "@a._manzano",
-      "instagram": "https://www.instagram.com/a._manzano/"
     }
   ]
 }
