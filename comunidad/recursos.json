@@ -941,7 +941,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472140008,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "BOLA nieve.pdf",
@@ -950,7 +950,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472123783,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "BOLA NAVIDAD 5 años",
@@ -959,7 +959,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472115863,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Belén montable.pdf",
@@ -968,7 +968,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472105794,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Belén en mandala.pdf",
@@ -977,7 +977,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472092249,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "BANDERINES b/n",
@@ -986,7 +986,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472070415,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": " BANDERINES",
@@ -995,7 +995,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472058690,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": " Arbol felicitación.pdf",
@@ -1004,7 +1004,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472049796,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Velas.pdf",
@@ -1013,7 +1013,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471970799,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Queda navidad.pdf",
@@ -1022,7 +1022,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471953240,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Pictionary reli.pdf",
@@ -1031,7 +1031,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471936730,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Minilibro adviento ",
@@ -1040,7 +1040,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471928838,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Memory adviento .pdf",
@@ -1049,7 +1049,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471918884,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": " La Dulce Espera",
@@ -1058,7 +1058,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471906074,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "EN ADVIENTO ESPERAMOS A.pdf",
@@ -1067,7 +1067,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471892875,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "El ángel anunció a María que sería la madre de Dios.pdf",
@@ -1076,7 +1076,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471877908,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "corona calendario bn.pdf",
@@ -1085,7 +1085,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471864360,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "corona calendario color",
@@ -1094,7 +1094,7 @@
           "tipo": "image/png",
           "fechaOrden": 1795471854631,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Comecocos.pdf",
