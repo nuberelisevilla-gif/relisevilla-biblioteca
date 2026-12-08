@@ -275,7 +275,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795474085524,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "BINGO NAVIDAD.pdf",
