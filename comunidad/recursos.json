@@ -158,7 +158,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795468591301,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         }
       ]
     },
