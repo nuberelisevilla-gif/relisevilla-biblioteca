@@ -177,6 +177,8 @@
     .filtros-extra select {padding:9px 12px;border:1px solid #cddce7;border-radius:9px;background:white;color:var(--texto);min-width:190px}
     .filtros-extra .filtro-origen {margin:0 0 9px}
     .tarjeta-nombre {font-weight:bold;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+    .migas-v3 { flex-basis:100%; display:flex; flex-wrap:wrap; align-items:center; gap:5px; font-size:13px; margin-bottom:5px; color:var(--azul-oscuro); }
+    .miga-v3 { border:0; background:transparent; color:var(--azul); text-decoration:underline; cursor:pointer; padding:3px; font-size:13px; }
     /* CABECERA DEL CATÁLOGO */
 
     .barra {
@@ -521,7 +523,7 @@
       </div>
 
       <div id="recursos" class="recursos"></div>
-      <div class="cargar-mas-wrap"><button id="cargar-mas" type="button" class="categoria" hidden>Mostrar más materiales</button></div>
+      <!-- El botón Mostrar más se genera una sola vez desde JavaScript. -->
 
     </section>
 
@@ -606,7 +608,7 @@
 
     let materiales = [];
     let categoriaActual = 'Todos';
-    let subcategoriaActual = 'Todas';
+    let rutaActual = []; // Niveles de navegación dentro de la temática
     const tipoActividad = document.getElementById('tipo-actividad');
 
     const buscar = document.getElementById('buscar');
@@ -681,7 +683,6 @@ function obtenerCategoria(recurso) {
       if (!gruposDe(recurso).includes(grupo)) return [];
       const nuevas = Array.isArray(recurso.subcategorias) ? recurso.subcategorias.filter(Boolean) : [];
       if (nuevas.length) return [...new Set(nuevas)];
-      // Respaldo para registros anteriores que solo tienen etiquetas clásicas.
       if (grupo === 'Adviento y Navidad') {
         const equivalencias = [
           ['Adviento', ['adviento']], ['Navidad', ['navidad']],
@@ -693,6 +694,44 @@ function obtenerCategoria(recurso) {
           .map(([nombre]) => nombre);
       }
       return [];
+    }
+
+    // V3: usa rutas jerárquicas explícitas cuando estén disponibles.
+    // V2: cada subcategoría es una rama independiente; nunca inventamos niveles.
+    function rutasDe(recurso, grupo) {
+      if (!gruposDe(recurso).includes(grupo)) return [];
+      const rutas = [];
+      const añadir = ruta => {
+        if (!Array.isArray(ruta)) return;
+        let limpia = ruta.filter(x => typeof x === 'string' && x.trim()).map(x => x.trim());
+        if (normalizar(limpia[0]) === normalizar(grupo)) limpia = limpia.slice(1);
+        if (limpia.length && !rutas.some(r => JSON.stringify(r) === JSON.stringify(limpia))) rutas.push(limpia);
+      };
+      // El backend puede publicar varias rutas para un mismo material.
+      if (Array.isArray(recurso.rutasTematicas)) {
+        recurso.rutasTematicas.forEach(item => {
+          if (Array.isArray(item)) añadir(item);
+          else if (item && typeof item === 'object' && normalizar(item.tematica || item.categoria || grupo) === normalizar(grupo))
+            añadir(item.niveles || item.ruta || item.jerarquia);
+        });
+      }
+      if (recurso.jerarquias && typeof recurso.jerarquias === 'object' && !Array.isArray(recurso.jerarquias)) {
+        Object.keys(recurso.jerarquias).forEach(k => {
+          if (normalizar(k) !== normalizar(grupo)) return;
+          const valor = recurso.jerarquias[k];
+          if (Array.isArray(valor) && valor.every(x => typeof x === 'string')) añadir(valor);
+          else if (Array.isArray(valor)) valor.forEach(añadir);
+        });
+      }
+      if (Array.isArray(recurso.jerarquia)) añadir(recurso.jerarquia);
+      if (!rutas.length) subcategoriasDe(recurso, grupo).forEach(sub => añadir([sub]));
+      return rutas;
+    }
+
+    function rutaCoincide(recurso, grupo, prefijo) {
+      if (!prefijo.length) return true;
+      return rutasDe(recurso, grupo).some(ruta =>
+        prefijo.every((nivel, i) => normalizar(ruta[i]) === normalizar(nivel)));
     }
 
     function tiposDe(recurso) {
@@ -709,7 +748,7 @@ function obtenerCategoria(recurso) {
 
     function dibujarTipos() {
       const actual = tipoActividad.value;
-      const tipos = [...new Set(materiales.flatMap(tiposDe))].sort((a,b)=>a.localeCompare(b,'es'));
+      const tipos = [...new Set(materiales.flatMap(tiposDe))].filter(t => normalizar(t) !== 'recursos interactivos').sort((a,b)=>a.localeCompare(b,'es'));
       tipoActividad.replaceChildren();
       tipoActividad.appendChild(new Option('Todos los tipos', 'Todos'));
       tipos.forEach(tipo => tipoActividad.appendChild(new Option(tipo, tipo)));
@@ -730,7 +769,7 @@ function obtenerCategoria(recurso) {
         boton.setAttribute('aria-pressed', String(activa));
         boton.addEventListener('click', () => {
           categoriaActual = nombre;
-          subcategoriaActual = 'Todas';
+          rutaActual = [];
           dibujarCategorias();
           dibujarRecursos();
         });
@@ -745,27 +784,37 @@ function obtenerCategoria(recurso) {
         subcategorias.hidden = true;
         return;
       }
-      const nombres = [...new Set(materiales
-        .filter(r => gruposDe(r).includes(categoriaActual))
-        .flatMap(r => subcategoriasDe(r, categoriaActual)))].sort((a,b) => a.localeCompare(b,'es'));
-      // Siempre mostrar el apartado al elegir una temática, incluso si
-      // todavía no hay subcategorías asignadas a alguno de sus materiales.
       subcategorias.hidden = false;
-      const tituloSubcategorias = crearElemento('div', 'titulo-subcategorias', 'Subcategorías');
-      subcategorias.appendChild(tituloSubcategorias);
+      const cabecera = crearElemento('div', 'titulo-subcategorias', 'Explorar subcategorías');
+      subcategorias.appendChild(cabecera);
+      const migas = crearElemento('div', 'migas-v3');
+      const raiz = crearElemento('button', 'miga-v3', categoriaActual);
+      raiz.type = 'button';
+      raiz.addEventListener('click', () => { rutaActual = []; dibujarSubcategorias(); dibujarRecursos(); });
+      migas.appendChild(raiz);
+      rutaActual.forEach((nivel, i) => {
+        migas.appendChild(crearElemento('span', '', ' › '));
+        const paso = crearElemento('button', 'miga-v3', nivel);
+        paso.type = 'button';
+        paso.addEventListener('click', () => { rutaActual = rutaActual.slice(0, i + 1); dibujarSubcategorias(); dibujarRecursos(); });
+        migas.appendChild(paso);
+      });
+      subcategorias.appendChild(migas);
+      const nombres = [...new Set(materiales
+        .filter(r => gruposDe(r).includes(categoriaActual) && rutaCoincide(r, categoriaActual, rutaActual))
+        .flatMap(r => rutasDe(r, categoriaActual)
+          .filter(ruta => ruta.length > rutaActual.length)
+          .map(ruta => ruta[rutaActual.length])))].sort((a,b) => a.localeCompare(b,'es'));
       if (!nombres.length) {
         subcategorias.appendChild(crearElemento('span', 'sin-subcategorias',
-          'Esta temática todavía no tiene subcategorías asignadas.'));
+          rutaActual.length ? 'Estás en el último nivel de esta subcategoría.' : 'Esta temática todavía no tiene subcategorías asignadas.'));
         return;
       }
-      ['Todas', ...nombres].forEach(nombre => {
-        const boton = crearElemento('button', 'categoria', nombre);
+      nombres.forEach(nombre => {
+        const boton = crearElemento('button', 'categoria', nombre + ' ›');
         boton.type = 'button';
-        const activa = nombre === subcategoriaActual;
-        boton.classList.toggle('activa', activa);
-        boton.setAttribute('aria-pressed', String(activa));
         boton.addEventListener('click', () => {
-          subcategoriaActual = nombre;
+          rutaActual = [...rutaActual, nombre];
           dibujarSubcategorias();
           dibujarRecursos();
         });
@@ -873,13 +922,13 @@ function obtenerCategoria(recurso) {
       const texto = normalizar(buscar.value.trim());
       filtradosActuales = materiales.filter(recurso => {
         const coincideCategoria = categoriaActual === 'Todos' || gruposDe(recurso).includes(categoriaActual);
-        const coincideSubcategoria = subcategoriaActual === 'Todas' ||
-          subcategoriasDe(recurso, categoriaActual).some(c => normalizar(c) === normalizar(subcategoriaActual));
+        const coincideSubcategoria = categoriaActual === 'Todos' || rutaCoincide(recurso, categoriaActual, rutaActual);
         const coincideOrigen = !soloColaboradores.checked || Boolean(recurso.colaborador);
         const coincideTipo = tipoActividad.value === 'Todos' || tiposDe(recurso).includes(tipoActividad.value);
         const contenido = normalizar([
           recurso.nombre || '', obtenerCategorias(recurso).join(' '), gruposDe(recurso).join(' '),
           (Array.isArray(recurso.subcategorias) ? recurso.subcategorias : []).join(' '),
+          rutasDe(recurso, categoriaActual).flat().join(' '),
           tiposDe(recurso).join(' '), recurso.colaborador || '', recurso.ruta || ''
         ].join(' '));
         return coincideCategoria && coincideSubcategoria && coincideOrigen && coincideTipo && contenido.includes(texto);
@@ -901,7 +950,7 @@ function obtenerCategoria(recurso) {
     soloColaboradores.addEventListener('change', dibujarRecursos);
     tipoActividad.addEventListener('change', dibujarRecursos);
     document.getElementById('limpiar-filtros').addEventListener('click', () => {
-      categoriaActual = 'Todos'; subcategoriaActual = 'Todas';
+      categoriaActual = 'Todos'; rutaActual = [];
       soloColaboradores.checked = false; tipoActividad.value = 'Todos'; buscar.value = '';
       dibujarCategorias(); dibujarRecursos();
     });
