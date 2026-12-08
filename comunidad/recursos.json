@@ -266,7 +266,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795474336898,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Cuento Adviento 2024.pdf",
