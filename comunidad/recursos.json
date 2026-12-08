@@ -212,7 +212,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795473301950,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Masterchristmas.pdf",
@@ -221,7 +221,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795473078940,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         }
       ]
     },
