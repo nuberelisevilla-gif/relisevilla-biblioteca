@@ -521,6 +521,7 @@
       </div>
 
       <div id="recursos" class="recursos"></div>
+      <div class="cargar-mas-wrap"><button id="cargar-mas" type="button" class="categoria" hidden>Mostrar más materiales</button></div>
 
     </section>
 
@@ -684,15 +685,23 @@ function obtenerCategoria(recurso) {
     }
 
     function tiposDe(recurso) {
-      return Array.isArray(recurso.tiposActividad) ? recurso.tiposActividad : [];
+      const tipos = Array.isArray(recurso.tiposActividad) ? recurso.tiposActividad.filter(Boolean) : [];
+      if (tipos.length) return [...new Set(tipos)];
+      const antiguas = obtenerCategorias(recurso).map(normalizar);
+      const inferidos = [];
+      if (antiguas.includes('actividades y juegos')) inferidos.push('Juegos');
+      if (antiguas.includes('manualidades y decoracion')) inferidos.push('Manualidades y decoración');
+      if (antiguas.includes('celebraciones y tradiciones')) inferidos.push('Celebraciones y tradiciones');
+      if (antiguas.includes('material variado')) inferidos.push('Otros materiales');
+      return inferidos;
     }
 
     function dibujarTipos() {
       const actual = tipoActividad.value;
       const tipos = [...new Set(materiales.flatMap(tiposDe))].sort((a,b)=>a.localeCompare(b,'es'));
-      tipoActividad.replaceChildren(new Option('Todos los tipos','Todos'));
-      tipos.forEach(tipo => tipoActividad.add(new Option(tipo,tipo)));
-      if (!tipos.length) tipoActividad.add(new Option('Sin tipos clasificados', 'sin-tipos')); 
+      tipoActividad.replaceChildren();
+      tipoActividad.appendChild(new Option('Todos los tipos', 'Todos'));
+      tipos.forEach(tipo => tipoActividad.appendChild(new Option(tipo, tipo)));
       tipoActividad.value = tipos.includes(actual) ? actual : 'Todos';
     }
 
@@ -848,43 +857,33 @@ function obtenerCategoria(recurso) {
       });
     }
 
-    function dibujarRecursos() {
+    function dibujarRecursos(reiniciar = true) {
+      if (reiniciar) limiteVisible = 24;
       const texto = normalizar(buscar.value.trim());
-
-      const filtrados = materiales.filter(recurso => {
-       const coincideCategoria = categoriaActual === 'Todos' || gruposDe(recurso).includes(categoriaActual);
-       const coincideSubcategoria = subcategoriaActual === 'Todas' ||
-         subcategoriasDe(recurso, categoriaActual).some(c => normalizar(c) === normalizar(subcategoriaActual));
-       const coincideOrigen = !soloColaboradores.checked || Boolean(recurso.colaborador);
-       const coincideTipo = tipoActividad.value === 'Todos' || tiposDe(recurso).includes(tipoActividad.value);
-
-const contenido = normalizar(
-          recurso.nombre + ' ' +
-          obtenerCategorias(recurso).join(' ') + ' ' +
-          gruposDe(recurso).join(' ') + ' ' +
-          (recurso.subcategorias || []).join(' ') + ' ' +
-          tiposDe(recurso).join(' ') + ' ' +
-          (recurso.colaborador || '') + ' ' +
-          recurso.ruta
-        );
-
-        return coincideCategoria && coincideSubcategoria && coincideOrigen && coincideTipo &&
-               contenido.includes(texto);
+      filtradosActuales = materiales.filter(recurso => {
+        const coincideCategoria = categoriaActual === 'Todos' || gruposDe(recurso).includes(categoriaActual);
+        const coincideSubcategoria = subcategoriaActual === 'Todas' ||
+          subcategoriasDe(recurso, categoriaActual).some(c => normalizar(c) === normalizar(subcategoriaActual));
+        const coincideOrigen = !soloColaboradores.checked || Boolean(recurso.colaborador);
+        const coincideTipo = tipoActividad.value === 'Todos' || tiposDe(recurso).includes(tipoActividad.value);
+        const contenido = normalizar([
+          recurso.nombre || '', obtenerCategorias(recurso).join(' '), gruposDe(recurso).join(' '),
+          (Array.isArray(recurso.subcategorias) ? recurso.subcategorias : []).join(' '),
+          tiposDe(recurso).join(' '), recurso.colaborador || '', recurso.ruta || ''
+        ].join(' '));
+        return coincideCategoria && coincideSubcategoria && coincideOrigen && coincideTipo && contenido.includes(texto);
       });
-
       contenedor.replaceChildren();
-
-      contador.textContent =
-        filtrados.length + ' recursos';
-
-      estado.textContent = filtrados.length
-        ? ''
-        : 'No se han encontrado materiales con esos filtros.';
-
-      filtrados.forEach(recurso => {
-        contenedor.appendChild(crearTarjeta(recurso));
-      });
+      contador.textContent = filtradosActuales.length + ' recursos';
+      estado.textContent = filtradosActuales.length ? '' : 'No se han encontrado materiales con esos filtros.';
+      const fragmento = document.createDocumentFragment();
+      filtradosActuales.slice(0, limiteVisible).forEach(recurso => fragmento.appendChild(crearTarjeta(recurso)));
+      contenedor.appendChild(fragmento);
+      botonMas.hidden = filtradosActuales.length <= limiteVisible;
+      if (!botonMas.hidden) botonMas.textContent = 'Mostrar más materiales (' + Math.min(filtradosActuales.length - limiteVisible, 24) + ')';
     }
+
+    botonMas.addEventListener('click', () => { limiteVisible += 24; dibujarRecursos(false); });
 
     buscar.addEventListener('input', dibujarRecursos);
     soloColaboradores.addEventListener('change', dibujarRecursos);
