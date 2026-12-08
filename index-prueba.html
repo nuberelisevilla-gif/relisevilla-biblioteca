@@ -673,7 +673,8 @@ function obtenerCategoria(recurso) {
     const ORDEN_TEMAS = [
       'Adviento y Navidad','Cuaresma y Semana Santa','Pascua y Pentecostés',
       'Biblia y personajes bíblicos','Jesús y sus enseñanzas',
-      'Santos y celebraciones','Valores cristianos','Otros materiales'
+      'Santos y celebraciones','Valores cristianos',
+      'Celebraciones y días especiales','Calendario y tiempos litúrgicos','Otros materiales'
     ];
 
     function gruposDe(recurso) {
@@ -744,6 +745,18 @@ function obtenerCategoria(recurso) {
         if (!Array.isArray(ruta)) return;
         let limpia = ruta.filter(x => typeof x === 'string' && x.trim())
           .map(x => normalizarNivelV3(x, grupo)).filter(Boolean);
+        // Las subcategorías del calendario son hojas, no carpetas anidadas.
+        // Algunas rutas heredadas añaden un tiempo litúrgico como tercer nivel.
+        // Conservamos únicamente la primera subcategoría reconocida.
+        if (grupo === 'Calendario y tiempos litúrgicos') {
+          const permitidas = [
+            'Calendario litúrgico completo', 'Año litúrgico y sus ciclos',
+            'Colores litúrgicos', 'Tiempo Ordinario', 'Fiestas y solemnidades'
+          ];
+          const reconocida = limpia.find(nivel =>
+            permitidas.some(nombre => normalizar(nombre) === normalizar(nivel)));
+          limpia = reconocida ? [reconocida] : [];
+        }
         // Evita repetir niveles consecutivos equivalentes.
         limpia = limpia.filter((x, i) => i === 0 || normalizar(x) !== normalizar(limpia[i - 1]));
         if (limpia.length && !rutas.some(r => JSON.stringify(r) === JSON.stringify(limpia))) rutas.push(limpia);
