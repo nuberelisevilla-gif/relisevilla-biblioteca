@@ -164,6 +164,13 @@
       color: white;
     }
 
+    /* FILTROS JERÁRQUICOS · SOLO VERSIÓN DE PRUEBA */
+    .subcategorias {display:flex;flex-wrap:wrap;gap:8px;margin:-10px 0 24px;padding:14px 16px;background:#eaf3f8;border-radius:13px}
+    .subcategorias[hidden] {display:none}
+    .subcategorias .categoria {font-weight:normal;padding:7px 12px}
+    .filtro-origen {display:flex;align-items:center;gap:9px;margin:0 0 18px;font-size:14px;color:var(--azul-oscuro)}
+    .filtro-origen input {width:17px;height:17px;accent-color:var(--azul)}
+
     /* CABECERA DEL CATÁLOGO */
 
     .barra {
@@ -487,6 +494,8 @@
       class="categorias"
       aria-label="Categorías de materiales"
     ></nav>
+    <nav id="subcategorias" class="subcategorias" aria-label="Subcategorías de materiales" hidden></nav>
+    <label class="filtro-origen"><input type="checkbox" id="solo-colaboradores"> Mostrar solo materiales de colaboradores</label>
 
     <section aria-label="Catálogo de materiales">
 
@@ -584,9 +593,12 @@
 
     let materiales = [];
     let categoriaActual = 'Todos';
+    let subcategoriaActual = 'Todas';
 
     const buscar = document.getElementById('buscar');
     const categorias = document.getElementById('categorias');
+    const subcategorias = document.getElementById('subcategorias');
+    const soloColaboradores = document.getElementById('solo-colaboradores');
     const contenedor = document.getElementById('recursos');
     const contador = document.getElementById('contador');
     const estado = document.getElementById('estado');
@@ -623,59 +635,98 @@ function obtenerCategoria(recurso) {
   return obtenerCategorias(recurso)[0];
 }
 
+    // Grupos comunes, compatibles con las etiquetas antiguas.
+    const GRUPOS = [
+      ['Adviento y Navidad', ['adviento', 'navidad', 'reyes magos y epifania']],
+      ['Cuaresma y Semana Santa', ['cuaresma', 'semana santa', 'via crucis']],
+      ['Pascua y Pentecostés', ['pascua', 'pentecostes', 'resurreccion']],
+      ['Biblia y personajes bíblicos', ['biblia', 'personajes biblicos', 'antiguo testamento']],
+      ['Jesús y sus enseñanzas', ['jesus', 'parabolas', 'milagros']],
+      ['Santos y celebraciones', ['santos', 'celebraciones y tradiciones', 'todos los santos']],
+      ['Valores cristianos', ['valores', 'paz', 'solidaridad']],
+      ['Actividades y juegos', ['actividades y juegos', 'juegos']],
+      ['Manualidades y decoración', ['manualidades y decoracion', 'manualidades']],
+      ['Otros materiales', ['material variado', 'general', 'otros materiales']]
+    ];
+
+    function nombreGrupo(valor) {
+      const n = normalizar(valor).trim();
+      const grupo = GRUPOS.find(([nombre, alias]) =>
+        normalizar(nombre) === n || alias.some(a => normalizar(a) === n)
+      );
+      return grupo ? grupo[0] : null;
+    }
+
+    function categoriasTematicas(recurso) {
+      return obtenerCategorias(recurso).filter(c => normalizar(c) !== 'material de colaboradores');
+    }
+
+    function gruposDe(recurso) {
+      const datos = [recurso.categoriaPrincipal, ...categoriasTematicas(recurso)].filter(Boolean);
+      // Si el backend futuro proporciona una categoría principal, se respeta.
+      if (recurso.categoriaPrincipal) return [nombreGrupo(recurso.categoriaPrincipal) || recurso.categoriaPrincipal];
+      const grupos = datos.map(nombreGrupo).filter(Boolean);
+      return [...new Set(grupos.length ? grupos : ['Otros materiales'])];
+    }
+
+    function subcategoriasDe(recurso, grupo) {
+      const explicit = [
+        ...(Array.isArray(recurso.subcategorias) ? recurso.subcategorias : []),
+        recurso.subcategoria
+      ].filter(Boolean);
+      if (explicit.length) return [...new Set(explicit)];
+      // Las etiquetas antiguas pueden funcionar como subcategorías.
+      return [...new Set(categoriasTematicas(recurso).filter(c =>
+        nombreGrupo(c) === grupo && normalizar(c) !== normalizar(grupo)
+      ))];
+    }
+
     function dibujarCategorias() {
       categorias.replaceChildren();
-
-      const ordenPreferido = [
-        'Adviento',
-        'Navidad',
-        'Reyes Magos y Epifanía',
-        'Actividades y Juegos',
-        'Manualidades y decoración',
-        'Celebraciones y tradiciones',
-        'Material variado'
-      ];
-
-      const nombresReales = [
-  ...new Set(materiales.flatMap(obtenerCategorias))
-];
-
-      nombresReales.sort((a, b) => {
-        const posicion = nombre =>
-          ordenPreferido.findIndex(
-            x => normalizar(x) === normalizar(nombre)
-          );
-
-        const pa = posicion(a);
-        const pb = posicion(b);
-
-        if (pa !== pb) {
-          return (pa < 0 ? 999 : pa) -
-                 (pb < 0 ? 999 : pb);
-        }
-
-        return a.localeCompare(b, 'es');
-      });
-
-      ['Todos', ...nombresReales].forEach(nombre => {
-        const boton = crearElemento(
-          'button', 'categoria', nombre
-        );
-
+      const disponibles = [...new Set(materiales.flatMap(gruposDe))];
+      const orden = GRUPOS.map(g => g[0]);
+      disponibles.sort((a,b) => (orden.indexOf(a) < 0 ? 999 : orden.indexOf(a)) -
+        (orden.indexOf(b) < 0 ? 999 : orden.indexOf(b)) || a.localeCompare(b,'es'));
+      ['Todos', ...disponibles].forEach(nombre => {
+        const boton = crearElemento('button', 'categoria', nombre);
         boton.type = 'button';
-
         const activa = nombre === categoriaActual;
-
         boton.classList.toggle('activa', activa);
         boton.setAttribute('aria-pressed', String(activa));
-
         boton.addEventListener('click', () => {
           categoriaActual = nombre;
+          subcategoriaActual = 'Todas';
           dibujarCategorias();
           dibujarRecursos();
         });
-
         categorias.appendChild(boton);
+      });
+      dibujarSubcategorias();
+    }
+
+    function dibujarSubcategorias() {
+      subcategorias.replaceChildren();
+      if (categoriaActual === 'Todos') {
+        subcategorias.hidden = true;
+        return;
+      }
+      const nombres = [...new Set(materiales
+        .filter(r => gruposDe(r).includes(categoriaActual))
+        .flatMap(r => subcategoriasDe(r, categoriaActual)))].sort((a,b) => a.localeCompare(b,'es'));
+      subcategorias.hidden = nombres.length === 0;
+      if (!nombres.length) return;
+      ['Todas', ...nombres].forEach(nombre => {
+        const boton = crearElemento('button', 'categoria', nombre);
+        boton.type = 'button';
+        const activa = nombre === subcategoriaActual;
+        boton.classList.toggle('activa', activa);
+        boton.setAttribute('aria-pressed', String(activa));
+        boton.addEventListener('click', () => {
+          subcategoriaActual = nombre;
+          dibujarSubcategorias();
+          dibujarRecursos();
+        });
+        subcategorias.appendChild(boton);
       });
     }
 
@@ -769,20 +820,18 @@ function obtenerCategoria(recurso) {
       const texto = normalizar(buscar.value.trim());
 
       const filtrados = materiales.filter(recurso => {
-       const coincideCategoria =
-  categoriaActual === 'Todos' ||
-  obtenerCategorias(recurso).some(
-    categoria =>
-      normalizar(categoria) === normalizar(categoriaActual)
-  );
+       const coincideCategoria = categoriaActual === 'Todos' || gruposDe(recurso).includes(categoriaActual);
+       const coincideSubcategoria = subcategoriaActual === 'Todas' ||
+         subcategoriasDe(recurso, categoriaActual).some(c => normalizar(c) === normalizar(subcategoriaActual));
+       const coincideOrigen = !soloColaboradores.checked || Boolean(recurso.colaborador);
 
-        const contenido = normalizar(
+const contenido = normalizar(
           recurso.nombre + ' ' +
           obtenerCategorias(recurso).join(' ') + ' ' +
           recurso.ruta
         );
 
-        return coincideCategoria &&
+        return coincideCategoria && coincideSubcategoria && coincideOrigen &&
                contenido.includes(texto);
       });
 
@@ -801,8 +850,9 @@ function obtenerCategoria(recurso) {
     }
 
     buscar.addEventListener('input', dibujarRecursos);
+    soloColaboradores.addEventListener('change', dibujarRecursos);
 
-    // Catálogo público: se conectará a Google Drive en una fase posterior.
+    // Catálogo de PRUEBAS: no se modifica la biblioteca pública.
     // La página no depende de google.script.run para mostrarse en móviles.
 fetch('./recursos-prueba.json', { cache: 'no-store' })
   .then(respuesta => {
