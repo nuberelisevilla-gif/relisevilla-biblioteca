@@ -644,7 +644,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795469769873,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Baraja elementos del Portal .pdf",
