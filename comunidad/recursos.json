@@ -662,7 +662,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795468343852,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Calendario de Adviento EP 2026.png",
