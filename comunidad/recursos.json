@@ -671,7 +671,7 @@
           "tipo": "image/png",
           "fechaOrden": 1795468140304,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Calendario de Adviento EI 2026.png",
@@ -680,7 +680,7 @@
           "tipo": "image/png",
           "fechaOrden": 1795468103854,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         }
       ]
     },
