@@ -656,8 +656,8 @@ function obtenerCategoria(recurso) {
     ];
 
     function gruposDe(recurso) {
-      if (Array.isArray(recurso.tematicas)) {
-        return recurso.tematicas.length ? [...new Set(recurso.tematicas)] : ['Otros materiales'];
+      if (Array.isArray(recurso.tematicas) && recurso.tematicas.length) {
+        return [...new Set(recurso.tematicas)];
       }
       // Compatibilidad si se consulta un catálogo anterior.
       const etiquetas = obtenerCategorias(recurso).map(normalizar);
@@ -666,8 +666,19 @@ function obtenerCategoria(recurso) {
     }
 
     function subcategoriasDe(recurso, grupo) {
-      if (Array.isArray(recurso.subcategorias)) {
-        return gruposDe(recurso).includes(grupo) ? recurso.subcategorias : [];
+      if (!gruposDe(recurso).includes(grupo)) return [];
+      const nuevas = Array.isArray(recurso.subcategorias) ? recurso.subcategorias.filter(Boolean) : [];
+      if (nuevas.length) return [...new Set(nuevas)];
+      // Respaldo para registros anteriores que solo tienen etiquetas clásicas.
+      if (grupo === 'Adviento y Navidad') {
+        const equivalencias = [
+          ['Adviento', ['adviento']], ['Navidad', ['navidad']],
+          ['Reyes Magos y Epifanía', ['reyes magos y epifania']],
+          ['Inmaculada', ['inmaculada']]
+        ];
+        const etiquetas = obtenerCategorias(recurso).map(normalizar);
+        return equivalencias.filter(([, alias]) => alias.some(a => etiquetas.includes(a)))
+          .map(([nombre]) => nombre);
       }
       return [];
     }
@@ -716,10 +727,16 @@ function obtenerCategoria(recurso) {
       const nombres = [...new Set(materiales
         .filter(r => gruposDe(r).includes(categoriaActual))
         .flatMap(r => subcategoriasDe(r, categoriaActual)))].sort((a,b) => a.localeCompare(b,'es'));
-      subcategorias.hidden = nombres.length === 0;
-      if (!nombres.length) return;
+      // Siempre mostrar el apartado al elegir una temática, incluso si
+      // todavía no hay subcategorías asignadas a alguno de sus materiales.
+      subcategorias.hidden = false;
       const tituloSubcategorias = crearElemento('div', 'titulo-subcategorias', 'Subcategorías');
       subcategorias.appendChild(tituloSubcategorias);
+      if (!nombres.length) {
+        subcategorias.appendChild(crearElemento('span', 'sin-subcategorias',
+          'Esta temática todavía no tiene subcategorías asignadas.'));
+        return;
+      }
       ['Todas', ...nombres].forEach(nombre => {
         const boton = crearElemento('button', 'categoria', nombre);
         boton.type = 'button';
@@ -751,7 +768,16 @@ function obtenerCategoria(recurso) {
       imagen.alt = 'Vista previa del material';
       imagen.loading = 'lazy';
 
+      // Algunos navegadores o archivos de Drive no responden al primer
+      // servidor de miniaturas. Probar una segunda URL antes del icono.
+      let intentoMiniatura = 0;
       imagen.onerror = function() {
+        if (intentoMiniatura === 0 && recurso.id) {
+          intentoMiniatura = 1;
+          imagen.src = 'https://lh3.googleusercontent.com/d/' +
+            encodeURIComponent(recurso.id) + '=w500';
+          return;
+        }
         miniatura.replaceChildren();
         miniatura.classList.add('sin-imagen');
         miniatura.textContent =
