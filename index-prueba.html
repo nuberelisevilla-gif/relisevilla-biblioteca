@@ -168,6 +168,7 @@
     .subcategorias {display:flex;flex-wrap:wrap;gap:8px;margin:-10px 0 24px;padding:14px 16px;background:#eaf3f8;border-radius:13px}
     .subcategorias[hidden] {display:none}
     .subcategorias .categoria {font-weight:normal;padding:7px 12px}
+    .titulo-subcategorias {flex-basis:100%;margin:0 0 3px;color:var(--azul-oscuro);font-size:15px;font-weight:700;line-height:1.4}
     .filtro-origen {display:flex;align-items:center;gap:9px;margin:0 0 18px;font-size:14px;color:var(--azul-oscuro)}
     .filtro-origen input {width:17px;height:17px;accent-color:var(--azul)}
 
@@ -717,6 +718,8 @@ function obtenerCategoria(recurso) {
         .flatMap(r => subcategoriasDe(r, categoriaActual)))].sort((a,b) => a.localeCompare(b,'es'));
       subcategorias.hidden = nombres.length === 0;
       if (!nombres.length) return;
+      const tituloSubcategorias = crearElemento('div', 'titulo-subcategorias', 'Subcategorías');
+      subcategorias.appendChild(tituloSubcategorias);
       ['Todas', ...nombres].forEach(nombre => {
         const boton = crearElemento('button', 'categoria', nombre);
         boton.type = 'button';
