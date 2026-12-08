@@ -725,7 +725,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472476395,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "puzzle navidad 2",
@@ -734,7 +734,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472468360,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": " puzles Navidad.pdf",
@@ -743,7 +743,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795472460802,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "LINCES.pdf",
