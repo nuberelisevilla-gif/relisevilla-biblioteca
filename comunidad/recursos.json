@@ -1103,7 +1103,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471831118,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Calendario de adviento.pdf",
@@ -1112,7 +1112,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471822177,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "calendario 2026",
@@ -1121,7 +1121,7 @@
           "tipo": "image/png",
           "fechaOrden": 1795471801147,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Bingo Adviento.pdf",
@@ -1130,7 +1130,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471799175,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "ADVIENTQUIZ.pdf",
@@ -1139,7 +1139,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471754624,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": " ADVIENTO EL CAMINO HACIA JESÚS.pdf",
@@ -1148,7 +1148,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471743962,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": " Abre el corazón.pdf",
@@ -1157,7 +1157,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795471733920,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "cartas reyes .pdf",
