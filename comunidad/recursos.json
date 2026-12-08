@@ -140,7 +140,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795469178222,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Scape room navidad.pdf",
