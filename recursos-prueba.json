@@ -543,52 +543,6 @@
     "clasificacionPanelV3": true
   },
   {
-    "id": "1vXacryiB6sMcMsO9dd74dBZif7mJGKc3",
-    "nombre": "1º EP ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1vXacryiB6sMcMsO9dd74dBZif7mJGKc3/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento y Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": true,
-    "etapaManualV3": true,
-    "clasificacionPanelV3": true
-  },
-  {
     "id": "1D5rePPt2L7qYWpqFsCs-dQNU_ZzJ_p_-",
     "nombre": "1º EP ADVIENTO BN.pdf",
     "categoria": "Material de colaboradores",
@@ -598,7 +552,7 @@
     "fechaIncorporacion": 1795798485472,
     "colaborador": "@relianaherrainz",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
@@ -624,10 +578,6 @@
     "rutasTematicas": [
       [
         "Adviento y Navidad",
-        "Adviento - Navidad"
-      ],
-      [
-        "Adviento y Navidad",
         "Adviento"
       ]
     ],
@@ -635,53 +585,9 @@
       "Primaria"
     ],
     "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1NSonXKWzTWn5pj7P22ldntQ5L_Q_73mR",
-    "nombre": "2º EP ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1NSonXKWzTWn5pj7P22ldntQ5L_Q_73mR/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "16NiJany6YHtlgK26CXPWctg0d1iSlGgP",
@@ -728,51 +634,6 @@
     ],
     "etapasEducativas": [
       "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1fyMFDRS8PgUXV8CiZcOTNUxF610sFSR7",
-    "nombre": "3 AÑOS ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1fyMFDRS8PgUXV8CiZcOTNUxF610sFSR7/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Infantil"
     ],
     "etapaSinEspecificar": false,
     "tipoManualV3": false,
@@ -829,101 +690,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1iXM7NMJpGkQqPxq7S_80M7HZ9H8CPdFD",
-    "nombre": "3 AÑOS ADVIENTO BN.pdf",
-    "categoria": "Material de colaboradores",
-    "ruta": "Adviento - Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1iXM7NMJpGkQqPxq7S_80M7HZ9H8CPdFD/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "colaborador": "@relianaherrainz",
-    "categorias": [
-      "Material de colaboradores"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "colaborador",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento - Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento - Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento - Navidad"
-      ],
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Infantil"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1SSGyLzDXfxoG9glB8aAVku7Z2VL7X8mb",
-    "nombre": "3º EP ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1SSGyLzDXfxoG9glB8aAVku7Z2VL7X8mb/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1r6wo-uMvpuquqqqkxjaihzSKplCGJquf",
     "nombre": "3º EP ADVIENTO BN.pdf",
     "categoria": "Material de colaboradores",
@@ -968,51 +734,6 @@
     ],
     "etapasEducativas": [
       "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1IHLNU5Xyci7kaHrUPrn3Z-w-_m9Vl2Z2",
-    "nombre": "4 AÑOS ADVIENTO BN.pdf.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1IHLNU5Xyci7kaHrUPrn3Z-w-_m9Vl2Z2/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Infantil"
     ],
     "etapaSinEspecificar": false,
     "tipoManualV3": false,
@@ -1100,51 +821,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1LQWUE0dE4sXfZPBwMmsU-A8bJGHm9huM",
-    "nombre": "4º EP ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1LQWUE0dE4sXfZPBwMmsU-A8bJGHm9huM/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1GXOu4R0XoLF5DarzVp_J6NbR8eliVHiJ",
     "nombre": "4º EP ADVIENTO BN.pdf",
     "categoria": "Material de colaboradores",
@@ -1189,51 +865,6 @@
     ],
     "etapasEducativas": [
       "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1f5xBOwUgC5ojmLyST-wtwUcNMrg65ext",
-    "nombre": "5 AÑOS ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1f5xBOwUgC5ojmLyST-wtwUcNMrg65ext/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Infantil"
     ],
     "etapaSinEspecificar": false,
     "tipoManualV3": false,
@@ -1290,51 +921,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1TZUf8P_JXDtPsNbYOY87rcyRHzh25MDK",
-    "nombre": "5º EP ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1TZUf8P_JXDtPsNbYOY87rcyRHzh25MDK/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1OZ3S7xdj71auBEzGlX79RiL9eUtaITTg",
     "nombre": "5º EP ADVIENTO BN.pdf",
     "categoria": "Material de colaboradores",
@@ -1372,51 +958,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1mzEz_-YSLevbp8ZqPuz1R8G1K87clQ9f",
-    "nombre": "6º EP ADVIENTO BN.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1mzEz_-YSLevbp8ZqPuz1R8G1K87clQ9f/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Adviento"
@@ -1600,49 +1141,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1kRxar38TqMtSwRpOoL9SeAmpUQ1FOKJX",
-    "nombre": "ADVIENTO EL CAMINO HACIA JESÚS.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1kRxar38TqMtSwRpOoL9SeAmpUQ1FOKJX/view?usp=drivesdk",
-    "fechaIncorporacion": 1637007825975,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Adviento"
@@ -2370,46 +1868,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1I2MKqg_s8maSKrwa9WZXXToEfpkFjfof",
-    "nombre": "Belén montable.pdf",
-    "categoria": "Manualidades y Decoración",
-    "ruta": "Manualidades y Decoración",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1I2MKqg_s8maSKrwa9WZXXToEfpkFjfof/view?usp=drivesdk",
-    "fechaIncorporacion": 1734298057942,
-    "categorias": [
-      "Manualidades y Decoración"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Nacimiento de Jesús"
-    ],
-    "tiposActividad": [
-      "Manualidades y decoración"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Manualidades y Decoración"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Nacimiento de Jesús"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1fdlOukQlzMVbaKWIHAEYPERg5jZampSc",
     "nombre": "Belén montable.pdf",
     "categoria": "Material de colaboradores",
@@ -2644,37 +2102,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1h5EKdQVqY6WAZX7E03CljirdsNEntjC3",
-    "nombre": "BOLA nieve.pdf",
-    "categoria": "Manualidades y Decoración",
-    "ruta": "Manualidades y Decoración",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1h5EKdQVqY6WAZX7E03CljirdsNEntjC3/view?usp=drivesdk",
-    "fechaIncorporacion": 1700593750636,
-    "categorias": [
-      "Manualidades y Decoración"
-    ],
-    "tematicas": [],
-    "subcategorias": [],
-    "tiposActividad": [
-      "Manualidades y decoración"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": true,
-    "nivelesCarpeta": [
-      "Manualidades y Decoración"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "12E8FOS5bZn4lT0yakh7sr2uyh-5dSs_I",
     "nombre": "BOLA nieve.pdf",
     "categoria": "Material de colaboradores",
@@ -2714,46 +2141,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1RcUkUDXX-j8IYe3XM1ZGaUKEb9rwcJJy",
-    "nombre": "Bolas de Nieve Navidad.pdf",
-    "categoria": "Manualidades y Decoración",
-    "ruta": "Manualidades y Decoración",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1RcUkUDXX-j8IYe3XM1ZGaUKEb9rwcJJy/view?usp=drivesdk",
-    "fechaIncorporacion": 1732793217043,
-    "categorias": [
-      "Manualidades y Decoración"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Manualidades y decoración"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Manualidades y Decoración"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -5735,57 +5122,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1iK8yMKADCVMPOGyzOZzaGQ7gRKfy0XYP",
-    "nombre": "dijiste Sí.pdf",
-    "categoria": "Material de colaboradores",
-    "ruta": "Adviento - Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1iK8yMKADCVMPOGyzOZzaGQ7gRKfy0XYP/view?usp=drivesdk",
-    "fechaIncorporacion": 1795543786846,
-    "colaborador": "@welenyreli",
-    "categorias": [
-      "Material de colaboradores",
-      "Navidad",
-      "Manualidades y Decoración",
-      "Celebraciones y tradiciones"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Manualidades y decoración"
-    ],
-    "procedencia": "colaborador",
-    "correccionManual": true,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento - Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento - Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento - Navidad"
-      ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1OyO4mbuuXqj0ATCozcKgRVUGnWcHqiau",
     "nombre": "dobble navidad .pdf",
     "categoria": "Actividades y Juegos",
@@ -5863,46 +5199,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1Znpso_ugnoczhurr2EJQ2CycB3qENRl6",
-    "nombre": "Dominó navideño.pdf",
-    "categoria": "Actividades y Juegos",
-    "ruta": "Actividades y Juegos",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1Znpso_ugnoczhurr2EJQ2CycB3qENRl6/view?usp=drivesdk",
-    "fechaIncorporacion": 1734298104737,
-    "categorias": [
-      "Actividades y Juegos"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Juegos imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Actividades y Juegos"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -6053,49 +5349,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1ZK8-OE6Izw2hS9jPNEi500X4mfBAZ70D",
-    "nombre": "El ángel anunció a María que sería la madre de Dios.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1ZK8-OE6Izw2hS9jPNEi500X4mfBAZ70D/view?usp=drivesdk",
-    "fechaIncorporacion": 1732793209039,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1BrUqHOEakuEWlMpvGm1FTaZSkF67PmV5",
     "nombre": "El ángel anunció a María que sería la madre de Dios.pdf",
     "categoria": "Material de colaboradores",
@@ -6139,49 +5392,6 @@
       [
         "Adviento y Navidad",
         "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1hC0UuthiuHHLqlU2E-uOkTBIgg1IDeol",
-    "nombre": "EN ADVIENTO ESPERAMOS A.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1hC0UuthiuHHLqlU2E-uOkTBIgg1IDeol/view?usp=drivesdk",
-    "fechaIncorporacion": 1700593750904,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
       ]
     ],
     "etapasEducativas": [],
@@ -6275,37 +5485,6 @@
         "Navidad"
       ]
     ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "10AWzecC4tohVbH-4bg5T5HEfkm_ScZ7g",
-    "nombre": "Estrella familia.pdf",
-    "categoria": "Manualidades y Decoración",
-    "ruta": "Manualidades y Decoración",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/10AWzecC4tohVbH-4bg5T5HEfkm_ScZ7g/view?usp=drivesdk",
-    "fechaIncorporacion": 1638289877082,
-    "categorias": [
-      "Manualidades y Decoración"
-    ],
-    "tematicas": [],
-    "subcategorias": [],
-    "tiposActividad": [
-      "Manualidades y decoración"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": true,
-    "nivelesCarpeta": [
-      "Manualidades y Decoración"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
     "etapasEducativas": [],
     "etapaSinEspecificar": true,
     "tipoManualV3": false,
@@ -7509,46 +6688,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1sUPr5qkfN41y-xWXEhXxJWLgwSmtC3aJ",
-    "nombre": "Inventa un villancico.pdf",
-    "categoria": "Actividades y Juegos",
-    "ruta": "Actividades y Juegos",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1sUPr5qkfN41y-xWXEhXxJWLgwSmtC3aJ/view?usp=drivesdk",
-    "fechaIncorporacion": 1734298005938,
-    "categorias": [
-      "Actividades y Juegos"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Juegos imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Actividades y Juegos"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1OPySv2cOYhL0rjRAFkanLMRou5du2VFQ",
     "nombre": "Inventa un villancico.pdf",
     "categoria": "Material de colaboradores",
@@ -8011,55 +7150,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1hiTVUHzVXrT5NEN47zrTaOed5yD6TWUi",
-    "nombre": "La-Inmaculada-Secundaria_Mesa-de-trabajo-1-1086x1536.png",
-    "categoria": "Inmaculada Concepción",
-    "ruta": "Inmaculada Concepción",
-    "tipo": "image/png",
-    "url": "https://drive.google.com/file/d/1hiTVUHzVXrT5NEN47zrTaOed5yD6TWUi/view?usp=drivesdk",
-    "fechaIncorporacion": 1795980285587,
-    "categorias": [
-      "Inmaculada Concepción"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Inmaculada"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Inmaculada Concepción"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Inmaculada Concepción"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Inmaculada Concepción"
-      ],
-      [
-        "Adviento y Navidad",
-        "Inmaculada"
-      ]
-    ],
-    "etapasEducativas": [
-      "Secundaria (ESO)"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1gWNvDLLEtE786-ObFolA7dPejprAgTyb",
     "nombre": "La-Inmaculada-Secundaria_Mesa-de-trabajo-1-1086x1536.png",
     "categoria": "Material de colaboradores",
@@ -8113,55 +7203,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1KvTss9ijmD-DWd_LmKtvG7-zuinAUC8U",
-    "nombre": "La-Inmaculada-Secundaria-02-1.jpg",
-    "categoria": "Inmaculada Concepción",
-    "ruta": "Inmaculada Concepción",
-    "tipo": "image/jpeg",
-    "url": "https://drive.google.com/file/d/1KvTss9ijmD-DWd_LmKtvG7-zuinAUC8U/view?usp=drivesdk",
-    "fechaIncorporacion": 1795980285587,
-    "categorias": [
-      "Inmaculada Concepción"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Inmaculada"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Inmaculada Concepción"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Inmaculada Concepción"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Inmaculada Concepción"
-      ],
-      [
-        "Adviento y Navidad",
-        "Inmaculada"
-      ]
-    ],
-    "etapasEducativas": [
-      "Secundaria (ESO)"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP",
     "nombre": "La-Inmaculada-Secundaria-02-1.jpg",
     "categoria": "Material de colaboradores",
@@ -8200,55 +7241,6 @@
       [
         "Adviento y Navidad",
         "Adviento - Navidad",
-        "Inmaculada Concepción"
-      ],
-      [
-        "Adviento y Navidad",
-        "Inmaculada"
-      ]
-    ],
-    "etapasEducativas": [
-      "Secundaria (ESO)"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1A2tpNrvgW-xVAmzAXW8UOlRb4Pfy6hB7",
-    "nombre": "La-Inmaculada-Secundaria-03.jpg",
-    "categoria": "Inmaculada Concepción",
-    "ruta": "Inmaculada Concepción",
-    "tipo": "image/jpeg",
-    "url": "https://drive.google.com/file/d/1A2tpNrvgW-xVAmzAXW8UOlRb4Pfy6hB7/view?usp=drivesdk",
-    "fechaIncorporacion": 1795980285587,
-    "categorias": [
-      "Inmaculada Concepción"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Inmaculada"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Inmaculada Concepción"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Inmaculada Concepción"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
         "Inmaculada Concepción"
       ],
       [
@@ -9209,46 +8201,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1ITTE12bXI-GEo0oWvRI2StEYxUrQy4ZU",
-    "nombre": "Niño Jesús.pdf",
-    "categoria": "Manualidades y Decoración",
-    "ruta": "Manualidades y Decoración",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1ITTE12bXI-GEo0oWvRI2StEYxUrQy4ZU/view?usp=drivesdk",
-    "fechaIncorporacion": 1638289873966,
-    "categorias": [
-      "Manualidades y Decoración"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Nacimiento de Jesús"
-    ],
-    "tiposActividad": [
-      "Manualidades y decoración"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Manualidades y Decoración"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Nacimiento de Jesús"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1HOda3uvCVbwAW35P_5VTJzf1TzVFuj60",
     "nombre": "Niño Jesús.pdf",
     "categoria": "Material de colaboradores",
@@ -9554,46 +8506,6 @@
       [
         "Adviento y Navidad",
         "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "16Vgp67MvByoDwTGEHb0AN4ciHqn1vxGg",
-    "nombre": "Pesebre que se abre.pdf",
-    "categoria": "Manualidades y Decoración",
-    "ruta": "Manualidades y Decoración",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/16Vgp67MvByoDwTGEHb0AN4ciHqn1vxGg/view?usp=drivesdk",
-    "fechaIncorporacion": 1732793497123,
-    "categorias": [
-      "Manualidades y Decoración"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Nacimiento de Jesús"
-    ],
-    "tiposActividad": [
-      "Manualidades y decoración"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Manualidades y Decoración"
-    ],
-    "rutaJerarquica": [],
-    "jerarquiaPendiente": true,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Nacimiento de Jesús"
       ]
     ],
     "etapasEducativas": [],
@@ -10014,54 +8926,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1NGGqYNsotk_ZK7MtZyusUvPphj4eKd3Z",
-    "nombre": "queda navidad.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1NGGqYNsotk_ZK7MtZyusUvPphj4eKd3Z/view?usp=drivesdk",
-    "fechaIncorporacion": 1701026478535,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento",
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1HYzMwdFfOV1lEiNszEGkpyY52JUeeR4O",
     "nombre": "Queda navidad.pdf",
     "categoria": "Material de colaboradores",
@@ -10321,51 +9185,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "19jxhc7WW3Z0p5zPcSn0AUOwAwTDPvVnN",
-    "nombre": "REPASO MI NAVIDAD 1º EP BN.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/19jxhc7WW3Z0p5zPcSn0AUOwAwTDPvVnN/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1DyjkMZ2H5jow_stvmkKZ9VXIS0jUNKea",
     "nombre": "REPASO MI NAVIDAD 1º EP BN.pdf",
     "categoria": "Material de colaboradores",
@@ -10403,51 +9222,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1y3CVCownabQTGZVvUOeImQ5Jp97sh2It",
-    "nombre": "REPASO MI NAVIDAD 1º EP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1y3CVCownabQTGZVvUOeImQ5Jp97sh2It/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -10511,51 +9285,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1J34PfjMMaVeTSXdddpYKXfuaJI9wU_2s",
-    "nombre": "REPASO MI NAVIDAD 1ºEP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1J34PfjMMaVeTSXdddpYKXfuaJI9wU_2s/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1neCXILaJkbgSTu_Akdfqg-zslPC_H4Ag",
     "nombre": "REPASO MI NAVIDAD 1ºEP.pdf",
     "categoria": "Material de colaboradores",
@@ -10593,51 +9322,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1wyJFMVSEqNvf4DnwIEenLrF5htGyB_bm",
-    "nombre": "REPASO MI NAVIDAD 2ºEP (1).pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1wyJFMVSEqNvf4DnwIEenLrF5htGyB_bm/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -10701,51 +9385,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1Vg9Q2j0TYHQl6qXlZlRIJPv-tQ3EpLtA",
-    "nombre": "REPASO MI NAVIDAD 2ºEP (2).pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1Vg9Q2j0TYHQl6qXlZlRIJPv-tQ3EpLtA/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1DzpEwGFWe-f5caJWWZEhgn2TR3ubNE_8",
     "nombre": "REPASO MI NAVIDAD 2ºEP (2).pdf",
     "categoria": "Material de colaboradores",
@@ -10783,51 +9422,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1loaWFzQjjzQX1zowQi8U-E_MH0p5uhR7",
-    "nombre": "REPASO MI NAVIDAD 2ºEP BN.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1loaWFzQjjzQX1zowQi8U-E_MH0p5uhR7/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Fichas de trabajo"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -10991,51 +9585,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1PWgw5YNuS5nrcZ2Ynp78eqOW1EK8jaaq",
-    "nombre": "REPASO MI NAVIDAD 3º EP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1PWgw5YNuS5nrcZ2Ynp78eqOW1EK8jaaq/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1U1A5-WRJnIBssbNljXJxJVDC9FchurTz",
     "nombre": "REPASO MI NAVIDAD 3º EP.pdf",
     "categoria": "Material de colaboradores",
@@ -11073,51 +9622,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1NRuw1YGUtNzGK4Hm2I8cSD4zXtyM6Zr2",
-    "nombre": "REPASO MI NAVIDAD 3ºEP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1NRuw1YGUtNzGK4Hm2I8cSD4zXtyM6Zr2/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -11281,51 +9785,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1y4RJjJpwH98Z35aPc8fKjbUqIWU_8Wup",
-    "nombre": "REPASO MI NAVIDAD 4º EP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1y4RJjJpwH98Z35aPc8fKjbUqIWU_8Wup/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "14CozLopQHrOljFTZ9JNl_9IEYQkOIrBB",
     "nombre": "REPASO MI NAVIDAD 4º EP.pdf",
     "categoria": "Material de colaboradores",
@@ -11363,51 +9822,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1xVREihNjKP714P34lv5XAPO5mVhRbp6Z",
-    "nombre": "REPASO MI NAVIDAD 4ºEP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1xVREihNjKP714P34lv5XAPO5mVhRbp6Z/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -11571,51 +9985,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "19Ugu_JQl8Ns8T3mUWGJ5GGvj83nOxqVD",
-    "nombre": "REPASO MI NAVIDAD 5º EP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/19Ugu_JQl8Ns8T3mUWGJ5GGvj83nOxqVD/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1Aj7EkeN9tLnk2BNHikZkSl3JMjWQYxJK",
     "nombre": "REPASO MI NAVIDAD 5º EP.pdf",
     "categoria": "Material de colaboradores",
@@ -11653,51 +10022,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1nFOykYSC-iyeLPkdw6XNf5Qv_QcF_vRS",
-    "nombre": "REPASO MI NAVIDAD 5ºEP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1nFOykYSC-iyeLPkdw6XNf5Qv_QcF_vRS/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -11761,51 +10085,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1xt0zy62HzR1kCMCcyIRU713AJFwCy_yl",
-    "nombre": "REPASO MI NAVIDAD 6º EP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1xt0zy62HzR1kCMCcyIRU713AJFwCy_yl/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "17_iIok_1L8IRHjyOvtw64o7dD3LzuJZr",
     "nombre": "REPASO MI NAVIDAD 6º EP.pdf",
     "categoria": "Material de colaboradores",
@@ -11843,51 +10122,6 @@
         "Adviento y Navidad",
         "Adviento - Navidad"
       ],
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [
-      "Primaria"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "11PebNG9r_M33BaUdCvIrT9rQRrtNBZmf",
-    "nombre": "REPASO MI NAVIDAD 6ºEP.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/11PebNG9r_M33BaUdCvIrT9rQRrtNBZmf/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
       [
         "Adviento y Navidad",
         "Navidad"
@@ -12697,49 +10931,6 @@
     "etapaManualV3": false
   },
   {
-    "id": "1ufDMBbdk87CKy2CmWpi9Axg6B8aVHBzm",
-    "nombre": "VALORO MI NAVIDAD.pdf",
-    "categoria": "Navidad",
-    "ruta": "Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1ufDMBbdk87CKy2CmWpi9Axg6B8aVHBzm/view?usp=drivesdk",
-    "fechaIncorporacion": 1795798485472,
-    "categorias": [
-      "Navidad"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Navidad"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Navidad"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
     "id": "1JGs5Ux-fjah9SWSqkkM9Z8v8SCQEhhXS",
     "nombre": "VALORO MI NAVIDAD.pdf",
     "categoria": "Material de colaboradores",
@@ -12838,49 +11029,6 @@
     "tipo": "application/pdf",
     "url": "https://drive.google.com/file/d/1fW-Bsad_p9GjYzixA63zjIsFakqVQVq3/view?usp=drivesdk",
     "fechaIncorporacion": 1638289877082,
-    "categorias": [
-      "Adviento"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [
-      "Adviento"
-    ],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
-    ],
-    "procedencia": "propio",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [
-      [
-        "Adviento y Navidad",
-        "Adviento"
-      ]
-    ],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "18Bk4S7jFlM-3BY1bZtl38rNFy1bBuMvU",
-    "nombre": "velas.pdf",
-    "categoria": "Adviento",
-    "ruta": "Adviento",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/18Bk4S7jFlM-3BY1bZtl38rNFy1bBuMvU/view?usp=drivesdk",
-    "fechaIncorporacion": 1732793375225,
     "categorias": [
       "Adviento"
     ],
