@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T15:36:37.007Z",
+  "actualizado": "2026-12-08T15:51:38.291Z",
   "recursos": [
     {
       "titulo": "Sopa de letras Navidad",
@@ -496,6 +496,19 @@
       "herramienta": "Genially",
       "enlace": "https://www.relisevilla.es/html/camino-belen-primaria",
       "portada": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQebvdwmGzr_1V3ZQ1cYP_yi1qgeQ0PV49mk760VZUTt6PVtQ75-jMo4_YY8WnbpZoTsGoqOAg-er62JvYGjWXZtaBFbQxBB9T1T8vIdH_5FqY-vU2S4GbWnNgeOek2fkWOD9UGZLP4kA0nRAVhFydyEOhKnYF0JQwfWuhUI4BH7yQ4fELWIOlZ6oa32th0=w16383"
+    },
+    {
+      "titulo": "La flota de la fe",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Tiempos litúrgicos",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/6af0aaa161937d25bb340c83",
+      "portada": "https://genially-thumbnails.genially.com/6af0aaa161937d25bb340c83.png?ts=1796205215449"
     }
   ]
 }
