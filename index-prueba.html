@@ -738,47 +738,54 @@ function obtenerCategoria(recurso) {
 
     // V3: usa rutas jerárquicas explícitas cuando estén disponibles.
     // V2: cada subcategoría es una rama independiente; nunca inventamos niveles.
+    // V3: cada ruta pertenece exclusivamente a su temática.
+    // Se ignoran rutas antiguas de carpetas y niveles no definidos en el panel.
+    const SUBCATEGORIAS_V3 = {
+      'Adviento y Navidad': ['Adviento', 'Inmaculada Concepción', 'Navidad y nacimiento de Jesús', 'Reyes Magos y Epifanía'],
+      'Cuaresma y Semana Santa': ['Cuaresma', 'Miércoles de Ceniza', 'Domingo de Ramos', 'Pasión y muerte de Jesús', 'Vía Crucis'],
+      'Pascua y Pentecostés': ['Resurrección', 'Tiempo de Pascua', 'Ascensión', 'Pentecostés'],
+      'Biblia y personajes bíblicos': ['Antiguo Testamento', 'Nuevo Testamento', 'Personajes bíblicos', 'Parábolas'],
+      'Jesús y sus enseñanzas': ['Vida de Jesús', 'Milagros', 'Enseñanzas de Jesús', 'Oración y Padre Nuestro'],
+      'Santos y celebraciones': ['Todos los Santos', 'Santos y santas', 'Celebraciones cristianas', 'Sacramentos'],
+      'Valores cristianos': ['Paz y convivencia', 'Amor y amistad', 'Solidaridad y ayuda', 'Perdón y reconciliación', 'Cuidado de la creación'],
+      'Celebraciones y días especiales': ['Día Escolar de la Paz', 'Día de Andalucía', 'Día del Flamenco', 'Día de la Familia', 'Día del Libro'],
+      'Otros materiales': [],
+      'Calendario y tiempos litúrgicos': ['Calendario litúrgico completo', 'Año litúrgico y sus ciclos', 'Colores litúrgicos', 'Tiempo Ordinario', 'Fiestas y solemnidades']
+    };
+
     function rutasDe(recurso, grupo) {
       if (!gruposDe(recurso).includes(grupo)) return [];
+      const permitidas = SUBCATEGORIAS_V3[grupo] || [];
       const rutas = [];
-      const añadir = ruta => {
-        if (!Array.isArray(ruta)) return;
-        let limpia = ruta.filter(x => typeof x === 'string' && x.trim())
-          .map(x => normalizarNivelV3(x, grupo)).filter(Boolean);
-        // Las subcategorías del calendario son hojas, no carpetas anidadas.
-        // Algunas rutas heredadas añaden un tiempo litúrgico como tercer nivel.
-        // Conservamos únicamente la primera subcategoría reconocida.
-        if (grupo === 'Calendario y tiempos litúrgicos') {
-          const permitidas = [
-            'Calendario litúrgico completo', 'Año litúrgico y sus ciclos',
-            'Colores litúrgicos', 'Tiempo Ordinario', 'Fiestas y solemnidades'
-          ];
-          const reconocida = limpia.find(nivel =>
-            permitidas.some(nombre => normalizar(nombre) === normalizar(nivel)));
-          limpia = reconocida ? [reconocida] : [];
-        }
-        // Evita repetir niveles consecutivos equivalentes.
-        limpia = limpia.filter((x, i) => i === 0 || normalizar(x) !== normalizar(limpia[i - 1]));
-        if (limpia.length && !rutas.some(r => JSON.stringify(r) === JSON.stringify(limpia))) rutas.push(limpia);
+      const añadir = (nombre) => {
+        const equivalencias = grupo === 'Adviento y Navidad' ? {
+          'navidad': 'Navidad y nacimiento de Jesús',
+          'nacimiento de jesus': 'Navidad y nacimiento de Jesús',
+          'inmaculada': 'Inmaculada Concepción',
+          'reyes magos y epifania': 'Reyes Magos y Epifanía'
+        } : {};
+        const nombreNormalizado = normalizar(nombre);
+        const equivalente = equivalencias[nombreNormalizado] || nombre;
+        const canonica = permitidas.find(x => normalizar(x) === normalizar(equivalente));
+        if (canonica && !rutas.some(r => r[0] === canonica)) rutas.push([canonica]);
       };
-      // El backend puede publicar varias rutas para un mismo material.
       if (Array.isArray(recurso.rutasTematicas)) {
-        recurso.rutasTematicas.forEach(item => {
-          if (Array.isArray(item)) añadir(item);
-          else if (item && typeof item === 'object' && normalizar(item.tematica || item.categoria || grupo) === normalizar(grupo))
-            añadir(item.niveles || item.ruta || item.jerarquia);
+        recurso.rutasTematicas.forEach(ruta => {
+          if (Array.isArray(ruta) && ruta.length >= 2 && normalizar(ruta[0]) === normalizar(grupo)) {
+            // La temática es el primer elemento; los siguientes solo son válidos
+            // si pertenecen a la lista oficial de subcategorías de ESA temática.
+            ruta.slice(1).forEach(añadir);
+          } else if (ruta && !Array.isArray(ruta) && typeof ruta === 'object' &&
+                     normalizar(ruta.tematica || ruta.categoria) === normalizar(grupo)) {
+            const niveles = ruta.niveles || ruta.ruta || ruta.jerarquia;
+            if (Array.isArray(niveles)) niveles.forEach(añadir);
+          }
         });
       }
-      if (recurso.jerarquias && typeof recurso.jerarquias === 'object' && !Array.isArray(recurso.jerarquias)) {
-        Object.keys(recurso.jerarquias).forEach(k => {
-          if (normalizar(k) !== normalizar(grupo)) return;
-          const valor = recurso.jerarquias[k];
-          if (Array.isArray(valor) && valor.every(x => typeof x === 'string')) añadir(valor);
-          else if (Array.isArray(valor)) valor.forEach(añadir);
-        });
+      // Solo para catálogos anteriores sin rutas V3, sin inventar jerarquías.
+      if (!Array.isArray(recurso.rutasTematicas)) {
+        subcategoriasDe(recurso, grupo).forEach(añadir);
       }
-      if (Array.isArray(recurso.jerarquia)) añadir(recurso.jerarquia);
-      if (!rutas.length) subcategoriasDe(recurso, grupo).forEach(sub => añadir([sub]));
       return rutas;
     }
 
