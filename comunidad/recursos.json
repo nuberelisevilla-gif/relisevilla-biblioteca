@@ -8,6 +8,24 @@
       "avatar": "https://drive.google.com/thumbnail?id=1bH75GGo2s-5p1OFnTLPNLWTNsNNJNfPW&sz=w400",
       "materiales": [
         {
+          "nombre": "BARCOS-RECORTABLES.pdf",
+          "url": "https://drive.google.com/file/d/1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796744329432,
+          "fecha": "08/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "La_Flota_de_la_Fe_tablero_actualizado.pdf",
+          "url": "https://drive.google.com/file/d/1J5eWGvE92UciL0f1A7sRqCSKSfXoJEBt/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1J5eWGvE92UciL0f1A7sRqCSKSfXoJEBt&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796744327092,
+          "fecha": "08/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "La-Inmaculada-Secundaria-03.jpg",
           "url": "https://drive.google.com/file/d/1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq&sz=w700",
@@ -1155,6 +1173,28 @@
   ],
   "novedades": [
     {
+      "nombre": "BARCOS-RECORTABLES.pdf",
+      "url": "https://drive.google.com/file/d/1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796744329432,
+      "fecha": "08/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "La_Flota_de_la_Fe_tablero_actualizado.pdf",
+      "url": "https://drive.google.com/file/d/1J5eWGvE92UciL0f1A7sRqCSKSfXoJEBt/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1J5eWGvE92UciL0f1A7sRqCSKSfXoJEBt&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796744327092,
+      "fecha": "08/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
       "nombre": "BELEN FLAMENCO PRO.pdf",
       "url": "https://drive.google.com/file/d/1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz&sz=w700",
@@ -1263,28 +1303,6 @@
       "nuevo": true,
       "autora": "@welenyreli",
       "instagram": "https://www.instagram.com/welenyreli/"
-    },
-    {
-      "nombre": "3 AÑOS ADVIENTO BN.pdf",
-      "url": "https://drive.google.com/file/d/10giIFeAE87S013UN3p9B3FnyNUEGENSv/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=10giIFeAE87S013UN3p9B3FnyNUEGENSv&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796067237563,
-      "fecha": "30/11/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "Adviento primer ciclo repasar y colorear.pdf",
-      "url": "https://drive.google.com/file/d/1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796054343560,
-      "fecha": "30/11/2026",
-      "nuevo": true,
-      "autora": "@reyes_de_reli",
-      "instagram": "https://www.instagram.com/reyes_de_reli/"
     }
   ]
 }
