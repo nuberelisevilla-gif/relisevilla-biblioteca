@@ -507,6 +507,9 @@
       <label for="tipo-actividad">Tipo de material
         <select id="tipo-actividad"><option value="Todos">Todos los tipos</option></select>
       </label>
+      <label for="etapa-educativa">Etapa educativa
+        <select id="etapa-educativa"><option value="Todas">Todas las etapas</option></select>
+      </label>
       <label class="filtro-origen"><input type="checkbox" id="solo-colaboradores"> Mostrar solo materiales de colaboradores</label>
       <button type="button" id="limpiar-filtros" class="categoria">Limpiar filtros</button>
     </div>
@@ -610,6 +613,7 @@
     let categoriaActual = 'Todos';
     let rutaActual = []; // Niveles de navegación dentro de la temática
     const tipoActividad = document.getElementById('tipo-actividad');
+    const etapaEducativa = document.getElementById('etapa-educativa');
 
     const buscar = document.getElementById('buscar');
     const categorias = document.getElementById('categorias');
@@ -696,6 +700,38 @@ function obtenerCategoria(recurso) {
       return [];
     }
 
+    // Agrupación visual: las carpetas originales de Drive NO se modifican.
+    function normalizarNivelV3(nivel, grupo) {
+      const n = normalizar(nivel).replace(/[\s_–—-]+/g, ' ').trim();
+      if (grupo === 'Adviento y Navidad') {
+        if (['adviento navidad', 'navidad adviento', 'adviento y navidad'].includes(n)) return '';
+        if (['inmaculada', 'inmaculada concepcion', 'la inmaculada concepcion', 'la inmaculada'].includes(n)) return 'Inmaculada Concepción';
+        if (['reyes magos y epifania', 'reyes magos', 'epifania'].includes(n)) return 'Reyes Magos y Epifanía';
+      }
+      if (normalizar(nivel) === normalizar(grupo)) return '';
+      return String(nivel).trim();
+    }
+
+    function etapasDe(recurso) {
+      const valores = Array.isArray(recurso.etapasEducativas) ? recurso.etapasEducativas : [];
+      const mapa = {
+        'infantil': 'Infantil', 'primaria': 'Primaria',
+        'secundaria': 'Secundaria (ESO)', 'secundaria (eso)': 'Secundaria (ESO)',
+        'eso': 'Secundaria (ESO)', 'bachillerato': 'Bachillerato'
+      };
+      return [...new Set(valores.map(x => mapa[normalizar(x)] || x).filter(Boolean))];
+    }
+
+    function dibujarEtapas() {
+      const actual = etapaEducativa.value;
+      const orden = ['Infantil', 'Primaria', 'Secundaria (ESO)', 'Bachillerato'];
+      etapaEducativa.replaceChildren();
+      etapaEducativa.appendChild(new Option('Todas las etapas', 'Todas'));
+      orden.forEach(etapa => etapaEducativa.appendChild(new Option(etapa, etapa)));
+      etapaEducativa.appendChild(new Option('Sin especificar', 'Sin especificar'));
+      etapaEducativa.value = [...orden, 'Sin especificar'].includes(actual) ? actual : 'Todas';
+    }
+
     // V3: usa rutas jerárquicas explícitas cuando estén disponibles.
     // V2: cada subcategoría es una rama independiente; nunca inventamos niveles.
     function rutasDe(recurso, grupo) {
@@ -703,8 +739,10 @@ function obtenerCategoria(recurso) {
       const rutas = [];
       const añadir = ruta => {
         if (!Array.isArray(ruta)) return;
-        let limpia = ruta.filter(x => typeof x === 'string' && x.trim()).map(x => x.trim());
-        if (normalizar(limpia[0]) === normalizar(grupo)) limpia = limpia.slice(1);
+        let limpia = ruta.filter(x => typeof x === 'string' && x.trim())
+          .map(x => normalizarNivelV3(x, grupo)).filter(Boolean);
+        // Evita repetir niveles consecutivos equivalentes.
+        limpia = limpia.filter((x, i) => i === 0 || normalizar(x) !== normalizar(limpia[i - 1]));
         if (limpia.length && !rutas.some(r => JSON.stringify(r) === JSON.stringify(limpia))) rutas.push(limpia);
       };
       // El backend puede publicar varias rutas para un mismo material.
@@ -925,13 +963,16 @@ function obtenerCategoria(recurso) {
         const coincideSubcategoria = categoriaActual === 'Todos' || rutaCoincide(recurso, categoriaActual, rutaActual);
         const coincideOrigen = !soloColaboradores.checked || Boolean(recurso.colaborador);
         const coincideTipo = tipoActividad.value === 'Todos' || tiposDe(recurso).includes(tipoActividad.value);
+        const etapas = etapasDe(recurso);
+        const coincideEtapa = etapaEducativa.value === 'Todas' ||
+          (etapaEducativa.value === 'Sin especificar' ? etapas.length === 0 : etapas.includes(etapaEducativa.value));
         const contenido = normalizar([
           recurso.nombre || '', obtenerCategorias(recurso).join(' '), gruposDe(recurso).join(' '),
           (Array.isArray(recurso.subcategorias) ? recurso.subcategorias : []).join(' '),
           rutasDe(recurso, categoriaActual).flat().join(' '),
           tiposDe(recurso).join(' '), recurso.colaborador || '', recurso.ruta || ''
         ].join(' '));
-        return coincideCategoria && coincideSubcategoria && coincideOrigen && coincideTipo && contenido.includes(texto);
+        return coincideCategoria && coincideSubcategoria && coincideOrigen && coincideTipo && coincideEtapa && contenido.includes(texto);
       });
       contenedor.replaceChildren();
       contador.textContent = filtradosActuales.length + ' recursos';
@@ -949,9 +990,10 @@ function obtenerCategoria(recurso) {
     buscar.addEventListener('input', dibujarRecursos);
     soloColaboradores.addEventListener('change', dibujarRecursos);
     tipoActividad.addEventListener('change', dibujarRecursos);
+    etapaEducativa.addEventListener('change', dibujarRecursos);
     document.getElementById('limpiar-filtros').addEventListener('click', () => {
       categoriaActual = 'Todos'; rutaActual = [];
-      soloColaboradores.checked = false; tipoActividad.value = 'Todos'; buscar.value = '';
+      soloColaboradores.checked = false; tipoActividad.value = 'Todos'; etapaEducativa.value = 'Todas'; buscar.value = '';
       dibujarCategorias(); dibujarRecursos();
     });
 
@@ -965,6 +1007,7 @@ fetch('./recursos-prueba.json', { cache: 'no-store' })
       .then(datos => {
         materiales = Array.isArray(datos) ? datos : [];
         dibujarTipos();
+        dibujarEtapas();
         dibujarCategorias();
         dibujarNovedades();
         dibujarRecursos();
