@@ -616,6 +616,17 @@
     const contenedor = document.getElementById('recursos');
     const contador = document.getElementById('contador');
     const estado = document.getElementById('estado');
+    let limiteVisible = 24;
+    let filtradosActuales = [];
+    const botonMas = document.createElement('button');
+    botonMas.type = 'button';
+    botonMas.className = 'categoria';
+    botonMas.hidden = true;
+    botonMas.style.margin = '22px auto';
+    botonMas.style.display = 'none';
+    botonMas.style.width = 'fit-content';
+    botonMas.textContent = 'Mostrar más materiales';
+    document.getElementById('recursos').insertAdjacentElement('afterend', botonMas);
 
     function crearElemento(tag, clase, texto) {
       const elemento = document.createElement(tag);
@@ -880,6 +891,7 @@ function obtenerCategoria(recurso) {
       filtradosActuales.slice(0, limiteVisible).forEach(recurso => fragmento.appendChild(crearTarjeta(recurso)));
       contenedor.appendChild(fragmento);
       botonMas.hidden = filtradosActuales.length <= limiteVisible;
+      botonMas.style.display = botonMas.hidden ? 'none' : 'block';
       if (!botonMas.hidden) botonMas.textContent = 'Mostrar más materiales (' + Math.min(filtradosActuales.length - limiteVisible, 24) + ')';
     }
 
