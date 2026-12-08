@@ -149,7 +149,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795468863030,
           "fecha": "23/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Dossier Navidad.pdf",
