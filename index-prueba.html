@@ -692,6 +692,7 @@ function obtenerCategoria(recurso) {
       const tipos = [...new Set(materiales.flatMap(tiposDe))].sort((a,b)=>a.localeCompare(b,'es'));
       tipoActividad.replaceChildren(new Option('Todos los tipos','Todos'));
       tipos.forEach(tipo => tipoActividad.add(new Option(tipo,tipo)));
+      if (!tipos.length) tipoActividad.add(new Option('Sin tipos clasificados', 'sin-tipos')); 
       tipoActividad.value = tipos.includes(actual) ? actual : 'Todos';
     }
 
@@ -782,6 +783,7 @@ function obtenerCategoria(recurso) {
         miniatura.classList.add('sin-imagen');
         miniatura.textContent =
           recurso.tipo === 'application/pdf' ? '📄' : '📁';
+        miniatura.title = 'Google Drive no permite mostrar la vista previa de este archivo';
       };
 
       imagen.src =
@@ -854,6 +856,7 @@ function obtenerCategoria(recurso) {
        const coincideSubcategoria = subcategoriaActual === 'Todas' ||
          subcategoriasDe(recurso, categoriaActual).some(c => normalizar(c) === normalizar(subcategoriaActual));
        const coincideOrigen = !soloColaboradores.checked || Boolean(recurso.colaborador);
+       const coincideTipo = tipoActividad.value === 'Todos' || tiposDe(recurso).includes(tipoActividad.value);
 
 const contenido = normalizar(
           recurso.nombre + ' ' +
@@ -906,7 +909,8 @@ fetch('./recursos-prueba.json', { cache: 'no-store' })
         dibujarNovedades();
         dibujarRecursos();
       })
-      .catch(() => {
+      .catch(error => {
+        console.error('Error al cargar o mostrar el catálogo:', error);
         estado.textContent =
           'Estamos preparando la conexión con nuestros materiales de Google Drive. ' +
           'Esta es una versión de prueba del diseño.';
@@ -917,4 +921,3 @@ fetch('./recursos-prueba.json', { cache: 'no-store' })
 
 </body>
 </html>
-
