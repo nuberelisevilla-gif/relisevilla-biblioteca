@@ -176,6 +176,8 @@
     .filtros-extra label:not(.filtro-origen) {display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:bold;color:var(--azul-oscuro)}
     .filtros-extra select {padding:9px 12px;border:1px solid #cddce7;border-radius:9px;background:white;color:var(--texto);min-width:190px}
     .filtros-extra .filtro-origen {margin:0 0 9px}
+    .aviso-etapas {display:flex;align-items:flex-start;gap:9px;margin:-10px 0 23px;padding:11px 14px;border:1px solid #d5e5f0;border-radius:10px;background:#f0f6fa;color:#405a70;font-size:12px;line-height:1.55}
+    .aviso-etapas strong {color:#15384e}
     .tarjeta-nombre {font-weight:bold;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
     .migas-v3 { flex-basis:100%; display:flex; flex-wrap:wrap; align-items:center; gap:5px; font-size:13px; margin-bottom:5px; color:var(--azul-oscuro); }
     .miga-v3 { border:0; background:transparent; color:var(--azul); text-decoration:underline; cursor:pointer; padding:3px; font-size:13px; }
@@ -513,6 +515,7 @@
       <label class="filtro-origen"><input type="checkbox" id="solo-colaboradores"> Mostrar solo materiales de colaboradores</label>
       <button type="button" id="limpiar-filtros" class="categoria">Limpiar filtros</button>
     </div>
+    <p class="aviso-etapas" role="note"><span aria-hidden="true">ⓘ</span><span><strong>Información sobre los filtros:</strong> Estamos trabajando en la clasificación de nuestros recursos. Algunos materiales todavía no tienen asignada una etapa educativa o un tipo de material específico. Te recomendamos explorar también el catálogo completo para descubrir recursos que puedan ser útiles en tus clases.</span></p>
 
     <section aria-label="Catálogo de materiales">
 
