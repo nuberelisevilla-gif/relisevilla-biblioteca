@@ -171,6 +171,11 @@
     .filtro-origen {display:flex;align-items:center;gap:9px;margin:0 0 18px;font-size:14px;color:var(--azul-oscuro)}
     .filtro-origen input {width:17px;height:17px;accent-color:var(--azul)}
 
+    .filtros-extra {display:flex;align-items:end;flex-wrap:wrap;gap:14px;margin:0 0 23px}
+    .filtros-extra label:not(.filtro-origen) {display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:bold;color:var(--azul-oscuro)}
+    .filtros-extra select {padding:9px 12px;border:1px solid #cddce7;border-radius:9px;background:white;color:var(--texto);min-width:190px}
+    .filtros-extra .filtro-origen {margin:0 0 9px}
+    .tarjeta-nombre {font-weight:bold;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
     /* CABECERA DEL CATÁLOGO */
 
     .barra {
@@ -447,7 +452,7 @@
   </p>
 
   <p style="margin:0 0 10px;">
-    Por el momento, encontrarás disponibles los recursos
+    Actualmente encontrarás principalmente recursos
     de <strong>Adviento y Navidad</strong>.
     Próximamente iremos incorporando nuevas temáticas
     y materiales para tus clases de Religión Católica.
@@ -484,7 +489,7 @@
         id="buscar"
         class="buscador"
         type="search"
-        placeholder="Buscar Adviento, Navidad, juegos, fichas..."
+        placeholder="Buscar Navidad, Semana Santa, juegos, autores..."
         aria-label="Buscar recursos educativos"
       >
     </section>
@@ -495,7 +500,13 @@
       aria-label="Categorías de materiales"
     ></nav>
     <nav id="subcategorias" class="subcategorias" aria-label="Subcategorías de materiales" hidden></nav>
-    <label class="filtro-origen"><input type="checkbox" id="solo-colaboradores"> Mostrar solo materiales de colaboradores</label>
+    <div class="filtros-extra">
+      <label for="tipo-actividad">Tipo de material
+        <select id="tipo-actividad"><option value="Todos">Todos los tipos</option></select>
+      </label>
+      <label class="filtro-origen"><input type="checkbox" id="solo-colaboradores"> Mostrar solo materiales de colaboradores</label>
+      <button type="button" id="limpiar-filtros" class="categoria">Limpiar filtros</button>
+    </div>
 
     <section aria-label="Catálogo de materiales">
 
@@ -594,6 +605,7 @@
     let materiales = [];
     let categoriaActual = 'Todos';
     let subcategoriaActual = 'Todas';
+    const tipoActividad = document.getElementById('tipo-actividad');
 
     const buscar = document.getElementById('buscar');
     const categorias = document.getElementById('categorias');
@@ -635,56 +647,46 @@ function obtenerCategoria(recurso) {
   return obtenerCategorias(recurso)[0];
 }
 
-    // Grupos comunes, compatibles con las etiquetas antiguas.
-    const GRUPOS = [
-      ['Adviento y Navidad', ['adviento', 'navidad', 'reyes magos y epifania']],
-      ['Cuaresma y Semana Santa', ['cuaresma', 'semana santa', 'via crucis']],
-      ['Pascua y Pentecostés', ['pascua', 'pentecostes', 'resurreccion']],
-      ['Biblia y personajes bíblicos', ['biblia', 'personajes biblicos', 'antiguo testamento']],
-      ['Jesús y sus enseñanzas', ['jesus', 'parabolas', 'milagros']],
-      ['Santos y celebraciones', ['santos', 'celebraciones y tradiciones', 'todos los santos']],
-      ['Valores cristianos', ['valores', 'paz', 'solidaridad']],
-      ['Actividades y juegos', ['actividades y juegos', 'juegos']],
-      ['Manualidades y decoración', ['manualidades y decoracion', 'manualidades']],
-      ['Otros materiales', ['material variado', 'general', 'otros materiales']]
+    // La versión V2 usa temáticas y tipos por separado.
+    const ORDEN_TEMAS = [
+      'Adviento y Navidad','Cuaresma y Semana Santa','Pascua y Pentecostés',
+      'Biblia y personajes bíblicos','Jesús y sus enseñanzas',
+      'Santos y celebraciones','Valores cristianos','Otros materiales'
     ];
 
-    function nombreGrupo(valor) {
-      const n = normalizar(valor).trim();
-      const grupo = GRUPOS.find(([nombre, alias]) =>
-        normalizar(nombre) === n || alias.some(a => normalizar(a) === n)
-      );
-      return grupo ? grupo[0] : null;
-    }
-
-    function categoriasTematicas(recurso) {
-      return obtenerCategorias(recurso).filter(c => normalizar(c) !== 'material de colaboradores');
-    }
-
     function gruposDe(recurso) {
-      const datos = [recurso.categoriaPrincipal, ...categoriasTematicas(recurso)].filter(Boolean);
-      // Si el backend futuro proporciona una categoría principal, se respeta.
-      if (recurso.categoriaPrincipal) return [nombreGrupo(recurso.categoriaPrincipal) || recurso.categoriaPrincipal];
-      const grupos = datos.map(nombreGrupo).filter(Boolean);
-      return [...new Set(grupos.length ? grupos : ['Otros materiales'])];
+      if (Array.isArray(recurso.tematicas)) {
+        return recurso.tematicas.length ? [...new Set(recurso.tematicas)] : ['Otros materiales'];
+      }
+      // Compatibilidad si se consulta un catálogo anterior.
+      const etiquetas = obtenerCategorias(recurso).map(normalizar);
+      if (etiquetas.some(x => ['adviento','navidad','reyes magos y epifania'].includes(x))) return ['Adviento y Navidad'];
+      return ['Otros materiales'];
     }
 
     function subcategoriasDe(recurso, grupo) {
-      const explicit = [
-        ...(Array.isArray(recurso.subcategorias) ? recurso.subcategorias : []),
-        recurso.subcategoria
-      ].filter(Boolean);
-      if (explicit.length) return [...new Set(explicit)];
-      // Las etiquetas antiguas pueden funcionar como subcategorías.
-      return [...new Set(categoriasTematicas(recurso).filter(c =>
-        nombreGrupo(c) === grupo && normalizar(c) !== normalizar(grupo)
-      ))];
+      if (Array.isArray(recurso.subcategorias)) {
+        return gruposDe(recurso).includes(grupo) ? recurso.subcategorias : [];
+      }
+      return [];
+    }
+
+    function tiposDe(recurso) {
+      return Array.isArray(recurso.tiposActividad) ? recurso.tiposActividad : [];
+    }
+
+    function dibujarTipos() {
+      const actual = tipoActividad.value;
+      const tipos = [...new Set(materiales.flatMap(tiposDe))].sort((a,b)=>a.localeCompare(b,'es'));
+      tipoActividad.replaceChildren(new Option('Todos los tipos','Todos'));
+      tipos.forEach(tipo => tipoActividad.add(new Option(tipo,tipo)));
+      tipoActividad.value = tipos.includes(actual) ? actual : 'Todos';
     }
 
     function dibujarCategorias() {
       categorias.replaceChildren();
       const disponibles = [...new Set(materiales.flatMap(gruposDe))];
-      const orden = GRUPOS.map(g => g[0]);
+      const orden = ORDEN_TEMAS;
       disponibles.sort((a,b) => (orden.indexOf(a) < 0 ? 999 : orden.indexOf(a)) -
         (orden.indexOf(b) < 0 ? 999 : orden.indexOf(b)) || a.localeCompare(b,'es'));
       ['Todos', ...disponibles].forEach(nombre => {
@@ -763,7 +765,7 @@ function obtenerCategoria(recurso) {
       const etiqueta = crearElemento(
         'div',
         'etiqueta',
-        obtenerCategoria(recurso)
+        gruposDe(recurso).join(' · ')
       );
 
       const enlace = crearElemento(
@@ -776,7 +778,8 @@ function obtenerCategoria(recurso) {
       enlace.target = '_blank';
       enlace.rel = 'noopener noreferrer';
 
-      tarjeta.append(miniatura, etiqueta);
+      const nombre = crearElemento('div', 'tarjeta-nombre', recurso.nombre);
+      tarjeta.append(miniatura, etiqueta, nombre);
 
       if (recurso.colaborador) {
         const autor = crearElemento(
@@ -805,12 +808,10 @@ function obtenerCategoria(recurso) {
       seccion.hidden = recientes.length === 0;
       recientes.forEach(recurso => {
         const tarjeta = crearTarjeta(recurso);
-        const nombre = crearElemento('div', 'tarjeta-nombre', recurso.nombre);
         const fecha = new Date(Number(recurso.fechaIncorporacion));
         const etiquetaFecha = crearElemento('div', 'tarjeta-fecha',
           'Incorporado: ' + fecha.toLocaleDateString('es-ES', { day:'numeric', month:'long', year:'numeric' }));
         const enlace = tarjeta.querySelector('.enlace');
-        tarjeta.insertBefore(nombre, enlace);
         tarjeta.insertBefore(etiquetaFecha, enlace);
         lista.appendChild(tarjeta);
       });
@@ -828,10 +829,14 @@ function obtenerCategoria(recurso) {
 const contenido = normalizar(
           recurso.nombre + ' ' +
           obtenerCategorias(recurso).join(' ') + ' ' +
+          gruposDe(recurso).join(' ') + ' ' +
+          (recurso.subcategorias || []).join(' ') + ' ' +
+          tiposDe(recurso).join(' ') + ' ' +
+          (recurso.colaborador || '') + ' ' +
           recurso.ruta
         );
 
-        return coincideCategoria && coincideSubcategoria && coincideOrigen &&
+        return coincideCategoria && coincideSubcategoria && coincideOrigen && coincideTipo &&
                contenido.includes(texto);
       });
 
@@ -851,6 +856,12 @@ const contenido = normalizar(
 
     buscar.addEventListener('input', dibujarRecursos);
     soloColaboradores.addEventListener('change', dibujarRecursos);
+    tipoActividad.addEventListener('change', dibujarRecursos);
+    document.getElementById('limpiar-filtros').addEventListener('click', () => {
+      categoriaActual = 'Todos'; subcategoriaActual = 'Todas';
+      soloColaboradores.checked = false; tipoActividad.value = 'Todos'; buscar.value = '';
+      dibujarCategorias(); dibujarRecursos();
+    });
 
     // Catálogo de PRUEBAS: no se modifica la biblioteca pública.
     // La página no depende de google.script.run para mostrarse en móviles.
@@ -861,6 +872,7 @@ fetch('./recursos-prueba.json', { cache: 'no-store' })
       })
       .then(datos => {
         materiales = Array.isArray(datos) ? datos : [];
+        dibujarTipos();
         dibujarCategorias();
         dibujarNovedades();
         dibujarRecursos();
