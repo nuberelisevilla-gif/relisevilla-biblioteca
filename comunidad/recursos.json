@@ -131,7 +131,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795540990877,
           "fecha": "24/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "MasterChrist.pdf",
