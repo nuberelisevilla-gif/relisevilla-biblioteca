@@ -780,12 +780,14 @@
     "url": "https://drive.google.com/file/d/1iQB4qlJPDogR2V73r6UVMBF7qs-dyd7i/view?usp=drivesdk",
     "fechaIncorporacion": 1732872901646,
     "categorias": [
-      "Material variado"
+      "Adviento y Navidad"
     ],
-    "tematicas": [],
+    "tematicas": [
+      "Adviento y Navidad"
+    ],
     "subcategorias": [],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Fichas para colorear"
     ],
     "procedencia": "propio",
     "correccionManual": false,
@@ -796,11 +798,19 @@
     "rutaJerarquica": [],
     "jerarquiaPendiente": true,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1GXOu4R0XoLF5DarzVp_J6NbR8eliVHiJ",
@@ -2501,14 +2511,16 @@
     "url": "https://drive.google.com/file/d/1hMRUyBVsbGDPtTyFSDfKtyBu3XoDB8rP/view?usp=drivesdk",
     "fechaIncorporacion": 1699217941714,
     "categorias": [
-      "Actividades y Juegos"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Adviento"
+    ],
     "tiposActividad": [
-      "Juegos imprimibles"
+      "Carteles y murales"
     ],
     "procedencia": "propio",
     "correccionManual": false,
@@ -2519,11 +2531,20 @@
     "rutaJerarquica": [],
     "jerarquiaPendiente": true,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Adviento"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1V-rLUGrt24Z-Ij5GNhRMMEjiK0AHMak7",
@@ -2954,14 +2975,16 @@
     "url": "https://drive.google.com/file/d/1zbKqU7JApywDv6b7t9wingdkDpKl-Zfc/view?usp=drivesdk",
     "fechaIncorporacion": 1638289732412,
     "categorias": [
-      "Actividades y Juegos"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Adviento"
+    ],
     "tiposActividad": [
-      "Juegos imprimibles"
+      "Carteles y murales"
     ],
     "procedencia": "propio",
     "correccionManual": false,
@@ -2972,11 +2995,20 @@
     "rutaJerarquica": [],
     "jerarquiaPendiente": true,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Adviento"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1FSqdnfczAg1n25yaZeYZicMW7sAAZurW",
@@ -6529,14 +6561,14 @@
     "url": "https://drive.google.com/file/d/1_LJMTDT2wyMby0UhJSATb4QWk-hjidL5/view?usp=drivesdk",
     "fechaIncorporacion": 1731434664850,
     "categorias": [
-      "Manualidades y Decoración"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
     "subcategorias": [],
     "tiposActividad": [
-      "Manualidades y decoración"
+      "Fichas para colorear"
     ],
     "procedencia": "propio",
     "correccionManual": false,
@@ -6548,11 +6580,19 @@
     "rutaJerarquica": [],
     "jerarquiaPendiente": true,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria",
+      "Secundaria (ESO)"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1_MTPT_jsOGjYhAHQp136BUZWVn-ZKI89",
@@ -6563,14 +6603,14 @@
     "url": "https://drive.google.com/file/d/1_MTPT_jsOGjYhAHQp136BUZWVn-ZKI89/view?usp=drivesdk",
     "fechaIncorporacion": 1731434668368,
     "categorias": [
-      "Manualidades y Decoración"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
     "subcategorias": [],
     "tiposActividad": [
-      "Manualidades y decoración"
+      "Fichas para colorear"
     ],
     "procedencia": "propio",
     "correccionManual": false,
@@ -6582,11 +6622,19 @@
     "rutaJerarquica": [],
     "jerarquiaPendiente": true,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria",
+      "Secundaria (ESO)"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1_OOfu7iSf6WUvemPK4cH5R5jHz_qQ7xu",
@@ -6950,14 +6998,14 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
     "subcategorias": [],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Juegos imprimibles"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -6971,11 +7019,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria",
+      "Secundaria (ESO)"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1bW5I0lDvWdL3yKjXF1iSvzxFOfcl1PXH",
@@ -7221,12 +7277,14 @@
     "fechaIncorporacion": 1795475385336,
     "colaborador": "@profereli94",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
       "Juegos imprimibles"
     ],
@@ -7242,11 +7300,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1dIVEHS07RWjV7lkWQNUwu-dBVy38vEPu",
@@ -7258,12 +7324,14 @@
     "fechaIncorporacion": 1795469985622,
     "colaborador": "@reyes_de_reli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Reyes Magos y Epifanía"
+    ],
     "tiposActividad": [
       "Juegos imprimibles"
     ],
@@ -7279,11 +7347,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Reyes Magos y Epifanía"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1ZvWX4egiAcuGUHg8X081M7Go-e1vcx4n",
@@ -7295,12 +7371,14 @@
     "fechaIncorporacion": 1795541085349,
     "colaborador": "@belen_reli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Adviento"
+    ],
     "tiposActividad": [
       "Juegos imprimibles"
     ],
@@ -7316,11 +7394,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Adviento"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1dfFgqwhST0HLbw2l4a48AB-JoH8Mwg0L",
@@ -7332,13 +7418,19 @@
     "fechaIncorporacion": 1796054523646,
     "colaborador": "@maestraarc",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
+      "Fichas de trabajo",
+      "Fichas para colorear",
+      "Cuadernillos",
+      "Manualidades y decoración",
       "Otros materiales imprimibles"
     ],
     "procedencia": "colaborador",
@@ -7353,11 +7445,20 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1siM_9uzd5a8kr4SZg8lZeH6-KcjFgBPD",
@@ -7423,14 +7524,20 @@
     "fechaIncorporacion": 1796744385237,
     "colaborador": "@a._manzano",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad",
+      "Calendario y tiempos litúrgicos"
     ],
     "tematicas": [
-      "Adviento y Navidad"
+      "Adviento y Navidad",
+      "Calendario y tiempos litúrgicos"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Adviento",
+      "Navidad y nacimiento de Jesús",
+      "Año litúrgico y sus ciclos"
+    ],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Juegos imprimibles"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -7444,11 +7551,28 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Adviento"
+      ],
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ],
+      [
+        "Calendario y tiempos litúrgicos",
+        "Año litúrgico y sus ciclos"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria",
+      "Secundaria (ESO)"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1gWNvDLLEtE786-ObFolA7dPejprAgTyb",
@@ -7460,14 +7584,21 @@
     "fechaIncorporacion": 1795976686876,
     "colaborador": "@a._manzano",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad",
+      "María y sus advocaciones"
     ],
     "tematicas": [
-      "Adviento y Navidad"
+      "Adviento y Navidad",
+      "María y sus advocaciones"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Inmaculada Concepción",
+      "María"
+    ],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Fichas de trabajo",
+      "Carteles y murales",
+      "Presentaciones"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -7483,13 +7614,23 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Inmaculada Concepción"
+      ],
+      [
+        "María y sus advocaciones",
+        "María"
+      ]
+    ],
     "etapasEducativas": [
       "Secundaria (ESO)"
     ],
     "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1M2o3eH2EQls5ypy01Qdsl1KrEEv2aVFP",
@@ -7501,14 +7642,21 @@
     "fechaIncorporacion": 1795976686876,
     "colaborador": "@a._manzano",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad",
+      "María y sus advocaciones"
     ],
     "tematicas": [
-      "Adviento y Navidad"
+      "Adviento y Navidad",
+      "María y sus advocaciones"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Inmaculada Concepción",
+      "María"
+    ],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Fichas de trabajo",
+      "Otros materiales imprimibles",
+      "Presentaciones"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -7524,13 +7672,23 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Inmaculada Concepción"
+      ],
+      [
+        "María y sus advocaciones",
+        "María"
+      ]
+    ],
     "etapasEducativas": [
       "Secundaria (ESO)"
     ],
     "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1LH1NBTbtLFLP-MWAJ9npxIFcLI5b_uhq",
@@ -7542,14 +7700,21 @@
     "fechaIncorporacion": 1795976686876,
     "colaborador": "@a._manzano",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad",
+      "María y sus advocaciones"
     ],
     "tematicas": [
-      "Adviento y Navidad"
+      "Adviento y Navidad",
+      "María y sus advocaciones"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Inmaculada Concepción",
+      "María"
+    ],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Fichas de trabajo",
+      "Otros materiales imprimibles",
+      "Presentaciones"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -7565,13 +7730,23 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Inmaculada Concepción"
+      ],
+      [
+        "María y sus advocaciones",
+        "María"
+      ]
+    ],
     "etapasEducativas": [
       "Secundaria (ESO)"
     ],
     "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1hIyu_-zJbogDW0VvDLV67vcYsKEdKLGH",
@@ -7982,12 +8157,14 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Adviento"
+    ],
     "tiposActividad": [
       "Juegos imprimibles"
     ],
@@ -8003,11 +8180,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Adviento"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1Dsm-4e-B8s8q7nOnORAfL9fI09DNue4F",
@@ -8066,13 +8251,17 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Adviento"
+    ],
     "tiposActividad": [
+      "Fichas de trabajo",
+      "Fichas para colorear",
       "Cuadernillos"
     ],
     "procedencia": "colaborador",
@@ -8087,11 +8276,20 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Adviento"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1_5LBAkwzrZabYLDqN2NtfY7NcsIvcdV-",
@@ -8711,14 +8909,15 @@
     "url": "https://drive.google.com/file/d/1ay-7__GQlxZAKK6qvAkv6xZaFAs_SffC/view?usp=drivesdk",
     "fechaIncorporacion": 1704790834146,
     "categorias": [
-      "Material variado"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
     "subcategorias": [],
     "tiposActividad": [
-      "Fichas de trabajo"
+      "Fichas de trabajo",
+      "Otros materiales imprimibles"
     ],
     "procedencia": "propio",
     "correccionManual": false,
@@ -8729,11 +8928,19 @@
     "rutaJerarquica": [],
     "jerarquiaPendiente": true,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria",
+      "Secundaria (ESO)"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1RReXx2kK4v1FATISqY39VLq9UrJTl_9B",
@@ -8745,12 +8952,14 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
       "Juegos imprimibles"
     ],
@@ -8766,11 +8975,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1lAFUt44rWJKvYGFjJsAdqRgKKqWManGx",
@@ -8782,13 +8999,18 @@
     "fechaIncorporacion": 1795769687037,
     "colaborador": "@maestraarc",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
+      "Fichas de trabajo",
+      "Fichas para colorear",
+      "Manualidades y decoración",
       "Otros materiales imprimibles"
     ],
     "procedencia": "colaborador",
@@ -8803,11 +9025,20 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1qYS50U04bCsDx9KSqieCREViuQP5bk_S",
@@ -9104,12 +9335,14 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
       "Juegos imprimibles"
     ],
@@ -9125,11 +9358,20 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1qMBegJfzOekOCt_I4p_RFcbPsIPca9dH",
@@ -9141,14 +9383,17 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
-      "Juegos imprimibles"
+      "Juegos imprimibles",
+      "Manualidades y decoración"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -9162,11 +9407,20 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1XN8uBbSwi9_jhrF0L2rRtTseM0GXzhrp",
@@ -9414,14 +9668,17 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Fichas para colorear",
+      "Manualidades y decoración"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -9435,11 +9692,20 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil",
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1JKiX3rwSlj_l7HItyf268GfczX_FpIdC",
@@ -9778,51 +10044,14 @@
     "fechaIncorporacion": 1796164785765,
     "colaborador": "@relianaherrainz",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
     ],
-    "procedencia": "colaborador",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento - Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento - Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [
-      "Infantil"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V",
-    "nombre": "REPASO MI NAVIDAD 3 AÑOS BN.pdf",
-    "categoria": "Material de colaboradores",
-    "ruta": "Adviento - Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V/view?usp=drivesdk",
-    "fechaIncorporacion": 1796164785765,
-    "colaborador": "@relianaherrainz",
-    "categorias": [
-      "Material de colaboradores"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [],
     "tiposActividad": [
       "Fichas de trabajo"
     ],
@@ -9838,13 +10067,66 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
     "etapasEducativas": [
       "Infantil"
     ],
     "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
+  },
+  {
+    "id": "1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V",
+    "nombre": "REPASO MI NAVIDAD 3 AÑOS BN.pdf",
+    "categoria": "Material de colaboradores",
+    "ruta": "Adviento - Navidad",
+    "tipo": "application/pdf",
+    "url": "https://drive.google.com/file/d/1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V/view?usp=drivesdk",
+    "fechaIncorporacion": 1796164785765,
+    "colaborador": "@relianaherrainz",
+    "categorias": [
+      "Adviento y Navidad"
+    ],
+    "tematicas": [
+      "Adviento y Navidad"
+    ],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
+    "tiposActividad": [
+      "Fichas de trabajo"
+    ],
+    "procedencia": "colaborador",
+    "correccionManual": false,
+    "pendienteRevision": false,
+    "nivelesCarpeta": [
+      "Adviento - Navidad"
+    ],
+    "rutaJerarquica": [
+      "Adviento y Navidad",
+      "Adviento - Navidad"
+    ],
+    "jerarquiaPendiente": false,
+    "conflictoManualJerarquia": false,
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1U1A5-WRJnIBssbNljXJxJVDC9FchurTz",
@@ -9950,51 +10232,14 @@
     "fechaIncorporacion": 1796164785765,
     "colaborador": "@relianaherrainz",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
     ],
-    "procedencia": "colaborador",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento - Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento - Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [
-      "Infantil"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-",
-    "nombre": "REPASO MI NAVIDAD 4 AÑOS BN .pdf",
-    "categoria": "Material de colaboradores",
-    "ruta": "Adviento - Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-/view?usp=drivesdk",
-    "fechaIncorporacion": 1796164785765,
-    "colaborador": "@relianaherrainz",
-    "categorias": [
-      "Material de colaboradores"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [],
     "tiposActividad": [
       "Fichas de trabajo"
     ],
@@ -10010,13 +10255,66 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
     "etapasEducativas": [
       "Infantil"
     ],
     "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
+  },
+  {
+    "id": "1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-",
+    "nombre": "REPASO MI NAVIDAD 4 AÑOS BN .pdf",
+    "categoria": "Material de colaboradores",
+    "ruta": "Adviento - Navidad",
+    "tipo": "application/pdf",
+    "url": "https://drive.google.com/file/d/1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-/view?usp=drivesdk",
+    "fechaIncorporacion": 1796164785765,
+    "colaborador": "@relianaherrainz",
+    "categorias": [
+      "Adviento y Navidad"
+    ],
+    "tematicas": [
+      "Adviento y Navidad"
+    ],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
+    "tiposActividad": [
+      "Fichas de trabajo"
+    ],
+    "procedencia": "colaborador",
+    "correccionManual": false,
+    "pendienteRevision": false,
+    "nivelesCarpeta": [
+      "Adviento - Navidad"
+    ],
+    "rutaJerarquica": [
+      "Adviento y Navidad",
+      "Adviento - Navidad"
+    ],
+    "jerarquiaPendiente": false,
+    "conflictoManualJerarquia": false,
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "14CozLopQHrOljFTZ9JNl_9IEYQkOIrBB",
@@ -10037,7 +10335,8 @@
       "Navidad y nacimiento de Jesús"
     ],
     "tiposActividad": [
-      "Fichas para colorear"
+      "Fichas para colorear",
+      "Fichas de trabajo"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -10122,51 +10421,14 @@
     "fechaIncorporacion": 1796164785765,
     "colaborador": "@relianaherrainz",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
-    "tiposActividad": [
-      "Otros materiales imprimibles"
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
     ],
-    "procedencia": "colaborador",
-    "correccionManual": false,
-    "pendienteRevision": false,
-    "nivelesCarpeta": [
-      "Adviento - Navidad"
-    ],
-    "rutaJerarquica": [
-      "Adviento y Navidad",
-      "Adviento - Navidad"
-    ],
-    "jerarquiaPendiente": false,
-    "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [
-      "Infantil"
-    ],
-    "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
-  },
-  {
-    "id": "1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU",
-    "nombre": "REPASO MI NAVIDAD 5 AÑOS BN.pdf",
-    "categoria": "Material de colaboradores",
-    "ruta": "Adviento - Navidad",
-    "tipo": "application/pdf",
-    "url": "https://drive.google.com/file/d/1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU/view?usp=drivesdk",
-    "fechaIncorporacion": 1796164785765,
-    "colaborador": "@relianaherrainz",
-    "categorias": [
-      "Material de colaboradores"
-    ],
-    "tematicas": [
-      "Adviento y Navidad"
-    ],
-    "subcategorias": [],
     "tiposActividad": [
       "Fichas de trabajo"
     ],
@@ -10182,13 +10444,66 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
     "etapasEducativas": [
       "Infantil"
     ],
     "etapaSinEspecificar": false,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
+  },
+  {
+    "id": "1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU",
+    "nombre": "REPASO MI NAVIDAD 5 AÑOS BN.pdf",
+    "categoria": "Material de colaboradores",
+    "ruta": "Adviento - Navidad",
+    "tipo": "application/pdf",
+    "url": "https://drive.google.com/file/d/1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU/view?usp=drivesdk",
+    "fechaIncorporacion": 1796164785765,
+    "colaborador": "@relianaherrainz",
+    "categorias": [
+      "Adviento y Navidad"
+    ],
+    "tematicas": [
+      "Adviento y Navidad"
+    ],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
+    "tiposActividad": [
+      "Fichas de trabajo"
+    ],
+    "procedencia": "colaborador",
+    "correccionManual": false,
+    "pendienteRevision": false,
+    "nivelesCarpeta": [
+      "Adviento - Navidad"
+    ],
+    "rutaJerarquica": [
+      "Adviento y Navidad",
+      "Adviento - Navidad"
+    ],
+    "jerarquiaPendiente": false,
+    "conflictoManualJerarquia": false,
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1Aj7EkeN9tLnk2BNHikZkSl3JMjWQYxJK",
@@ -10534,14 +10849,17 @@
     "fechaIncorporacion": 1795469085434,
     "colaborador": "@belen_reli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Juegos imprimibles",
+      "Fichas de trabajo"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -10555,11 +10873,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1OT5tItVpAqunyF45B4BUCE8O2j9HPo9p",
@@ -10617,14 +10943,16 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
-      "Otros materiales imprimibles"
+      "Fichas de trabajo"
     ],
     "procedencia": "colaborador",
     "correccionManual": false,
@@ -10638,11 +10966,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Infantil"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "1_Pd6aEgbatA06NATvy6ScIFJ9nA7nIvw",
@@ -10930,13 +11266,17 @@
     "fechaIncorporacion": 1795474485910,
     "colaborador": "@profereli94",
     "categorias": [
-      "Material de colaboradores"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
+      "Juegos imprimibles",
+      "Fichas de trabajo",
       "Otros materiales imprimibles"
     ],
     "procedencia": "colaborador",
@@ -10951,11 +11291,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "10SXWxRELuEtJiILxR6k6WJWOMC11NH7u",
@@ -11016,17 +11364,17 @@
     "fechaIncorporacion": 1795472684964,
     "colaborador": "@welenyreli",
     "categorias": [
-      "Material de colaboradores",
-      "Navidad",
-      "Manualidades y Decoración",
-      "Celebraciones y tradiciones",
-      "Material variado"
+      "Adviento y Navidad"
     ],
     "tematicas": [
       "Adviento y Navidad"
     ],
-    "subcategorias": [],
+    "subcategorias": [
+      "Navidad y nacimiento de Jesús"
+    ],
     "tiposActividad": [
+      "Fichas de trabajo",
+      "Fichas para colorear",
       "Manualidades y decoración"
     ],
     "procedencia": "colaborador",
@@ -11041,11 +11389,19 @@
     ],
     "jerarquiaPendiente": false,
     "conflictoManualJerarquia": false,
-    "rutasTematicas": [],
-    "etapasEducativas": [],
-    "etapaSinEspecificar": true,
-    "tipoManualV3": false,
-    "etapaManualV3": false
+    "rutasTematicas": [
+      [
+        "Adviento y Navidad",
+        "Navidad y nacimiento de Jesús"
+      ]
+    ],
+    "etapasEducativas": [
+      "Primaria"
+    ],
+    "etapaSinEspecificar": false,
+    "tipoManualV3": true,
+    "etapaManualV3": true,
+    "clasificacionPanelV3": true
   },
   {
     "id": "12FNJDexZRdq5WT1JFyIf0ZujjEbZJ7n4",
