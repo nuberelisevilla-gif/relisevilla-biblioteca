@@ -617,7 +617,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795546251706,
           "fecha": "24/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Adviento primer ciclo.pdf",
