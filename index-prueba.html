@@ -766,9 +766,15 @@ function obtenerCategoria(recurso) {
         } : {};
         const nombreNormalizado = normalizar(nombre);
         const equivalente = equivalencias[nombreNormalizado] || nombre;
-        const canonica = permitidas.find(x => normalizar(x) === normalizar(equivalente));
-        if (canonica && !rutas.some(r => r[0] === canonica)) rutas.push([canonica]);
-      };
+        
+const canonica = permitidas.find(
+  x => normalizar(x) === normalizar(equivalente)
+) || String(equivalente || '').trim();
+
+if (canonica && !rutas.some(r => r[0] === canonica)) {
+  rutas.push([canonica]);
+};
+
       if (Array.isArray(recurso.rutasTematicas)) {
         recurso.rutasTematicas.forEach(ruta => {
           if (Array.isArray(ruta) && ruta.length >= 2 && normalizar(ruta[0]) === normalizar(grupo)) {
