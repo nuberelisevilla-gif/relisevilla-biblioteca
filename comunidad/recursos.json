@@ -635,7 +635,7 @@
           "tipo": "image/jpeg",
           "fechaOrden": 1795524227102,
           "fecha": "24/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "juego_los_3_reyes_magos.pdf",
