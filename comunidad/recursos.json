@@ -692,6 +692,15 @@
       "avatar": "https://drive.google.com/thumbnail?id=1uT-aro4agnP0gidR3Zp7glJ-yE6rvsQa&sz=w400",
       "materiales": [
         {
+          "nombre": "Cartas Reyes.pdf",
+          "url": "https://drive.google.com/file/d/14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1796940661619,
+          "fecha": "10/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "Colorea con números.pdf",
           "url": "https://drive.google.com/file/d/1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR&sz=w700",
@@ -1173,6 +1182,17 @@
   ],
   "novedades": [
     {
+      "nombre": "Cartas Reyes.pdf",
+      "url": "https://drive.google.com/file/d/14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1796940661619,
+      "fecha": "10/12/2026",
+      "nuevo": true,
+      "autora": "@welenyreli",
+      "instagram": "https://www.instagram.com/welenyreli/"
+    },
+    {
       "nombre": "BARCOS-RECORTABLES.pdf",
       "url": "https://drive.google.com/file/d/1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq&sz=w700",
@@ -1292,17 +1312,6 @@
       "nuevo": true,
       "autora": "@relianaherrainz",
       "instagram": ""
-    },
-    {
-      "nombre": "Colorea con números.pdf",
-      "url": "https://drive.google.com/file/d/1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1f5o5TS0rPA4ppWEQCfDVQ-hPKJvQnXgR&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796112507563,
-      "fecha": "01/12/2026",
-      "nuevo": true,
-      "autora": "@welenyreli",
-      "instagram": "https://www.instagram.com/welenyreli/"
     }
   ]
 }
