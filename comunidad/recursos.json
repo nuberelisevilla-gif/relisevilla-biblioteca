@@ -593,6 +593,15 @@
       "avatar": "https://drive.google.com/thumbnail?id=1ZLKrvYnoFotin2XbFoszBo-YisRE_fF4&sz=w400",
       "materiales": [
         {
+          "nombre": "Escenas de la Navidad 3D.pdf",
+          "url": "https://drive.google.com/file/d/12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1797030963520,
+          "fecha": "12/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "Adviento primer ciclo repasar y colorear.pdf",
           "url": "https://drive.google.com/file/d/1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1t2JoJcD0QdAdddpOCRwMggDn8aeGLS7i&sz=w700",
@@ -1182,6 +1191,17 @@
   ],
   "novedades": [
     {
+      "nombre": "Escenas de la Navidad 3D.pdf",
+      "url": "https://drive.google.com/file/d/12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1797030963520,
+      "fecha": "12/12/2026",
+      "nuevo": true,
+      "autora": "@reyes_de_reli",
+      "instagram": "https://www.instagram.com/reyes_de_reli/"
+    },
+    {
       "nombre": "Cartas Reyes.pdf",
       "url": "https://drive.google.com/file/d/14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m&sz=w700",
@@ -1297,17 +1317,6 @@
       "miniatura": "https://drive.google.com/thumbnail?id=1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V&sz=w700",
       "tipo": "application/pdf",
       "fechaOrden": 1796164458070,
-      "fecha": "01/12/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 3 AÑOS (1).pdf",
-      "url": "https://drive.google.com/file/d/1hB_pl8IWR8a6sDy4k7aJeNXb6Ngmtfpg/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1hB_pl8IWR8a6sDy4k7aJeNXb6Ngmtfpg&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796164457622,
       "fecha": "01/12/2026",
       "nuevo": true,
       "autora": "@relianaherrainz",
