@@ -203,7 +203,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795769488018,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Coronasadviento.pdf",
