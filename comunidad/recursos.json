@@ -374,7 +374,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023798,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 3ºEP.pdf",
@@ -383,7 +383,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023624,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 2ºEP (2).pdf",
@@ -392,7 +392,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023503,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 2ºEP BN.pdf",
@@ -401,7 +401,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023478,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 1º EP BN.pdf",
@@ -410,7 +410,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023432,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 1º EP.pdf",
@@ -419,7 +419,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023401,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 6º EP.pdf",
@@ -428,7 +428,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023128,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 3º EP.pdf",
@@ -437,7 +437,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023081,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 4º EP.pdf",
@@ -446,7 +446,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023047,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 4ºEP.pdf",
@@ -455,7 +455,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023034,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 1ºEP.pdf",
@@ -464,7 +464,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798023031,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 5ºEP.pdf",
@@ -473,7 +473,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798022864,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 5º EP.pdf",
@@ -482,7 +482,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798022712,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 2ºEP (1).pdf",
@@ -491,7 +491,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798022565,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "VALORO MI NAVIDAD.pdf",
@@ -500,7 +500,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795798022318,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "4 AÑOS ADVIENTO BN.pdf.pdf",
@@ -509,7 +509,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955792,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "2º EP ADVIENTO BN.pdf",
@@ -518,7 +518,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955716,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "3º EP ADVIENTO BN.pdf",
@@ -527,7 +527,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955706,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "3 AÑOS ADVIENTO BN.pdf",
@@ -536,7 +536,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955701,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "1º EP ADVIENTO BN.pdf",
@@ -545,7 +545,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955642,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "5º EP ADVIENTO BN.pdf",
@@ -554,7 +554,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955593,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "5 AÑOS ADVIENTO BN.pdf",
@@ -563,7 +563,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955541,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "4º EP ADVIENTO BN.pdf",
@@ -572,7 +572,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955534,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "6º EP ADVIENTO BN.pdf",
@@ -581,7 +581,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795797955531,
           "fecha": "27/11/2026",
-          "nuevo": true
+          "nuevo": false
         }
       ]
     },
