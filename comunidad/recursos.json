@@ -68,7 +68,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795895256334,
           "fecha": "28/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "estrellas copo2.pdf",
@@ -77,7 +77,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795895253736,
           "fecha": "28/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Cartel Navidad A4.pdf",
@@ -86,7 +86,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795895248615,
           "fecha": "28/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "ESTRELLAS DECORACIÓN.pdf.pdf",
@@ -95,7 +95,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795895245749,
           "fecha": "28/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Aprendemos palabras en reli.pdf.pdf",
