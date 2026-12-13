@@ -194,7 +194,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1795853873830,
           "fecha": "28/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Pasitos hacia la navidad",
