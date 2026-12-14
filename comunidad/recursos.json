@@ -32,7 +32,7 @@
           "tipo": "image/jpeg",
           "fechaOrden": 1795976689437,
           "fecha": "29/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "La-Inmaculada-Secundaria_Mesa-de-trabajo-1-1086x1536.png",
@@ -41,7 +41,7 @@
           "tipo": "image/png",
           "fechaOrden": 1795976686905,
           "fecha": "29/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "La-Inmaculada-Secundaria-02-1.jpg",
@@ -50,7 +50,7 @@
           "tipo": "image/jpeg",
           "fechaOrden": 1795976684249,
           "fecha": "29/11/2026",
-          "nuevo": true
+          "nuevo": false
         }
       ]
     },
