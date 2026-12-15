@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T21:51:39.871Z",
+  "actualizado": "2026-12-15T22:06:57.392Z",
   "recursos": [
     {
       "titulo": "Sopa de letras Navidad",
@@ -666,6 +666,84 @@
       ],
       "herramienta": "Kahoot",
       "enlace": "https://create.kahoot.it/share/la-navidad-infantil-y-primer-ciclo-de-primaria/33565e53-4b8b-48e0-8b7a-e5a2db51ce03",
+      "portada": ""
+    },
+    {
+      "titulo": "Gimkit La Navidad 2°3°ciclo primaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Gimkit",
+      "enlace": "https://www.gimkit.com/practice/6b187f348ceaeadaa1628fbb",
+      "portada": "https://www.gimkit.com/client/img/meta/gimkit.jpeg"
+    },
+    {
+      "titulo": "Kahoot Navidad 2°3°ciclo primaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Kahoot",
+      "enlace": "https://create.kahoot.it/share/navidad-una-noticia-que-cambio-el-mundo-primaria/13a7f15d-05c3-4f32-a8ff-aab4aa0e9dc5",
+      "portada": ""
+    },
+    {
+      "titulo": "Blooket Navidad 2° 3°ciclo",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Blooket",
+      "enlace": "https://dashboard.blooket.com/set/6b187e7a1748667fcfda0b7d",
+      "portada": ""
+    },
+    {
+      "titulo": "I Wordwall Navidad 2° 3°ciclo Primaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Wordwall",
+      "enlace": "https://wordwall.net/es/resource/125721641/godsnews-primaria-a-imprenta-completa-la-noticia",
+      "portada": ""
+    },
+    {
+      "titulo": "Gimkit Navidad Secundaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Gimkit",
+      "enlace": "https://www.gimkit.com/practice/6b187aa8f2ea9d1096475c8a",
+      "portada": "https://www.gimkit.com/client/img/meta/gimkit.jpeg"
+    },
+    {
+      "titulo": "Kahoot Navidad secundaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Kahoot",
+      "enlace": "https://create.kahoot.it/share/la-navidad-un-acontecimiento-que-cambio-la-historia/386edac0-46d9-4609-899a-d7fd5717e639",
       "portada": ""
     }
   ]
