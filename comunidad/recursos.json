@@ -8,6 +8,87 @@
       "avatar": "https://drive.google.com/thumbnail?id=1bH75GGo2s-5p1OFnTLPNLWTNsNNJNfPW&sz=w400",
       "materiales": [
         {
+          "nombre": "GodsNews_Navidad_pagina-3-1086x1536.png",
+          "url": "https://drive.google.com/file/d/1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372177738,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "GodsNews_Navidad_pagina-2-1086x1536.png",
+          "url": "https://drive.google.com/file/d/1JnaFFWp6Kt6xVDmOT05vpbmaRZoDjnSQ/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1JnaFFWp6Kt6xVDmOT05vpbmaRZoDjnSQ&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372177414,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "GodsNews_Navidad_pagina-4-1086x1536.png",
+          "url": "https://drive.google.com/file/d/1nEvAlOfSYuTJHKyQNxBwItwnb0D3lq3d/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1nEvAlOfSYuTJHKyQNxBwItwnb0D3lq3d&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372177277,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "GodsNews_Navidad_pagina-1-1086x1536.png",
+          "url": "https://drive.google.com/file/d/1ECTrgcxIbXOE0IwBCDBVAgmu6421yk01/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1ECTrgcxIbXOE0IwBCDBVAgmu6421yk01&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372177138,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "Primaria_Navidad_01.png",
+          "url": "https://drive.google.com/file/d/1g4kVQl927g2ohyQiHYgNOHJojQ1Vmy8p/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1g4kVQl927g2ohyQiHYgNOHJojQ1Vmy8p&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372119804,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "Primaria_Navidad_02.png",
+          "url": "https://drive.google.com/file/d/1AHhN49flOQjr4lXJX5wx5s2PIG30Zq9-/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1AHhN49flOQjr4lXJX5wx5s2PIG30Zq9-&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372119664,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "Primaria_Navidad_02.png",
+          "url": "https://drive.google.com/file/d/1jcoZf7LSCynyMXXA3I0_l-G13YBgkMD2/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1jcoZf7LSCynyMXXA3I0_l-G13YBgkMD2&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372103177,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "Primaria_Navidad_01.png",
+          "url": "https://drive.google.com/file/d/1pcgpWnmN0RilG4aHyYvEr0sZxjHUNmfv/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1pcgpWnmN0RilG4aHyYvEr0sZxjHUNmfv&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372102774,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "La-Navidad-en-mi-bolsillo_-cuento-acordeon.png",
+          "url": "https://drive.google.com/file/d/1rxTPShEAa54JXhbpaG1cZQs7wxdqCE0Q/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1rxTPShEAa54JXhbpaG1cZQs7wxdqCE0Q&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797372102442,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "BARCOS-RECORTABLES.pdf",
           "url": "https://drive.google.com/file/d/1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq&sz=w700",
@@ -1191,6 +1272,105 @@
   ],
   "novedades": [
     {
+      "nombre": "GodsNews_Navidad_pagina-3-1086x1536.png",
+      "url": "https://drive.google.com/file/d/1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372177738,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "GodsNews_Navidad_pagina-2-1086x1536.png",
+      "url": "https://drive.google.com/file/d/1JnaFFWp6Kt6xVDmOT05vpbmaRZoDjnSQ/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1JnaFFWp6Kt6xVDmOT05vpbmaRZoDjnSQ&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372177414,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "GodsNews_Navidad_pagina-4-1086x1536.png",
+      "url": "https://drive.google.com/file/d/1nEvAlOfSYuTJHKyQNxBwItwnb0D3lq3d/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1nEvAlOfSYuTJHKyQNxBwItwnb0D3lq3d&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372177277,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "GodsNews_Navidad_pagina-1-1086x1536.png",
+      "url": "https://drive.google.com/file/d/1ECTrgcxIbXOE0IwBCDBVAgmu6421yk01/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1ECTrgcxIbXOE0IwBCDBVAgmu6421yk01&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372177138,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "Primaria_Navidad_01.png",
+      "url": "https://drive.google.com/file/d/1g4kVQl927g2ohyQiHYgNOHJojQ1Vmy8p/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1g4kVQl927g2ohyQiHYgNOHJojQ1Vmy8p&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372119804,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "Primaria_Navidad_02.png",
+      "url": "https://drive.google.com/file/d/1AHhN49flOQjr4lXJX5wx5s2PIG30Zq9-/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1AHhN49flOQjr4lXJX5wx5s2PIG30Zq9-&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372119664,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "Primaria_Navidad_02.png",
+      "url": "https://drive.google.com/file/d/1jcoZf7LSCynyMXXA3I0_l-G13YBgkMD2/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1jcoZf7LSCynyMXXA3I0_l-G13YBgkMD2&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372103177,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "Primaria_Navidad_01.png",
+      "url": "https://drive.google.com/file/d/1pcgpWnmN0RilG4aHyYvEr0sZxjHUNmfv/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1pcgpWnmN0RilG4aHyYvEr0sZxjHUNmfv&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372102774,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "La-Navidad-en-mi-bolsillo_-cuento-acordeon.png",
+      "url": "https://drive.google.com/file/d/1rxTPShEAa54JXhbpaG1cZQs7wxdqCE0Q/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1rxTPShEAa54JXhbpaG1cZQs7wxdqCE0Q&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797372102442,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
       "nombre": "Escenas de la Navidad 3D.pdf",
       "url": "https://drive.google.com/file/d/12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_&sz=w700",
@@ -1222,105 +1402,6 @@
       "nuevo": true,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
-    },
-    {
-      "nombre": "La_Flota_de_la_Fe_tablero_actualizado.pdf",
-      "url": "https://drive.google.com/file/d/1J5eWGvE92UciL0f1A7sRqCSKSfXoJEBt/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1J5eWGvE92UciL0f1A7sRqCSKSfXoJEBt&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796744327092,
-      "fecha": "08/12/2026",
-      "nuevo": true,
-      "autora": "@a._manzano",
-      "instagram": "https://www.instagram.com/a._manzano/"
-    },
-    {
-      "nombre": "BELEN FLAMENCO PRO.pdf",
-      "url": "https://drive.google.com/file/d/1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1MUyrYfC_c-e1RLI4vbwUq9z9WJ2cnKMz&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796335218914,
-      "fecha": "03/12/2026",
-      "nuevo": true,
-      "autora": "@profereli94",
-      "instagram": "https://www.instagram.com/profereli94/"
-    },
-    {
-      "nombre": "BELEN FLAMENCO PERSONAJES PRINCIPALES.pdf",
-      "url": "https://drive.google.com/file/d/1sbzg-yYxyzKdT0nmF0PFevjQabUqJXWO/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1sbzg-yYxyzKdT0nmF0PFevjQabUqJXWO&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796335215551,
-      "fecha": "03/12/2026",
-      "nuevo": true,
-      "autora": "@profereli94",
-      "instagram": "https://www.instagram.com/profereli94/"
-    },
-    {
-      "nombre": "BELEN FLAMENCO PERSONAJES SECUNDARIOS.pdf",
-      "url": "https://drive.google.com/file/d/1BvAbpnDI8XMLSbqhbdlt0CoMRUqUqCGL/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1BvAbpnDI8XMLSbqhbdlt0CoMRUqUqCGL&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796335213152,
-      "fecha": "03/12/2026",
-      "nuevo": true,
-      "autora": "@profereli94",
-      "instagram": "https://www.instagram.com/profereli94/"
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 5 AÑOS BN.pdf",
-      "url": "https://drive.google.com/file/d/1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1FYd_q8yIJXPsnb8MZk1QwAK2xvlToGPU&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796164522957,
-      "fecha": "01/12/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 5 AÑOS (1).pdf",
-      "url": "https://drive.google.com/file/d/1yiS9UkIcTyL9sWzS5ypFQcK04wsU5kFE/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1yiS9UkIcTyL9sWzS5ypFQcK04wsU5kFE&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796164522166,
-      "fecha": "01/12/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 4 AÑOS .pdf",
-      "url": "https://drive.google.com/file/d/1PpargerG21j8VT7DyubWumI4UiiK_AvM/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1PpargerG21j8VT7DyubWumI4UiiK_AvM&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796164475234,
-      "fecha": "01/12/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 4 AÑOS BN .pdf",
-      "url": "https://drive.google.com/file/d/1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1a9op6xowW6zI_7Za5Ra6wOiQr9Xyos9-&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796164473446,
-      "fecha": "01/12/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
-    },
-    {
-      "nombre": "REPASO MI NAVIDAD 3 AÑOS BN.pdf",
-      "url": "https://drive.google.com/file/d/1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1nEPjV3k2yV4vORxNvSMPQX9aNnch5R8V&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796164458070,
-      "fecha": "01/12/2026",
-      "nuevo": true,
-      "autora": "@relianaherrainz",
-      "instagram": ""
     }
   ]
 }
