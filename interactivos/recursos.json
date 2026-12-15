@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T22:06:57.392Z",
+  "actualizado": "2026-12-15T22:21:51.830Z",
   "recursos": [
     {
       "titulo": "Sopa de letras Navidad",
@@ -745,6 +745,58 @@
       "herramienta": "Kahoot",
       "enlace": "https://create.kahoot.it/share/la-navidad-un-acontecimiento-que-cambio-la-historia/386edac0-46d9-4609-899a-d7fd5717e639",
       "portada": ""
+    },
+    {
+      "titulo": "Baamboozle Navidad Secundaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Baamboozle",
+      "enlace": "https://www.baamboozle.com/game/5156226",
+      "portada": ""
+    },
+    {
+      "titulo": "Blooket Navidad Secundaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Blooket",
+      "enlace": "https://dashboard.blooket.com/set/6b1858185046b1c5b08f828d",
+      "portada": ""
+    },
+    {
+      "titulo": "Wordwall Navidad Secundaria",
+      "autor": "@a._manzano",
+      "compartidoPor": "@a._manzano",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Secundaria"
+      ],
+      "herramienta": "Wordwall",
+      "enlace": "https://wordwall.net/es/resource/125720336/godsnews-el-tren-de-las-pruebas-de-bel%C3%A9n",
+      "portada": ""
+    },
+    {
+      "titulo": "Genially Rumbo a Belén",
+      "autor": "@anac.reli",
+      "compartidoPor": "@anac.reli",
+      "esAutor": true,
+      "tematica": "Adviento y Navidad",
+      "etapas": [
+        "Primaria"
+      ],
+      "herramienta": "Genially",
+      "enlace": "https://view.genially.com/6b0f2a206656ec4003994e37",
+      "portada": "https://genially-thumbnails.genially.com/6b0f2a206656ec4003994e37.png?ts=1797330086071"
     }
   ]
 }
