@@ -8,6 +8,24 @@
       "avatar": "https://drive.google.com/thumbnail?id=1bH75GGo2s-5p1OFnTLPNLWTNsNNJNfPW&sz=w400",
       "materiales": [
         {
+          "nombre": "Comic-navideno_-¡Ha-nacido-Jesus.png",
+          "url": "https://drive.google.com/file/d/1KwBVIrnIUi-5_RYI55uB_sH8suNUSsSk/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1KwBVIrnIUi-5_RYI55uB_sH8suNUSsSk&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797374939527,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
+          "nombre": "Construye-tu-propio-Belen-de-Navidad.png",
+          "url": "https://drive.google.com/file/d/1Bhv93F7emunbQzcww3yabPilRc2c13vm/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1Bhv93F7emunbQzcww3yabPilRc2c13vm&sz=w700",
+          "tipo": "image/png",
+          "fechaOrden": 1797374939380,
+          "fecha": "15/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "GodsNews_Navidad_pagina-3-1086x1536.png",
           "url": "https://drive.google.com/file/d/1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY&sz=w700",
@@ -1272,6 +1290,28 @@
   ],
   "novedades": [
     {
+      "nombre": "Comic-navideno_-¡Ha-nacido-Jesus.png",
+      "url": "https://drive.google.com/file/d/1KwBVIrnIUi-5_RYI55uB_sH8suNUSsSk/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1KwBVIrnIUi-5_RYI55uB_sH8suNUSsSk&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797374939527,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
+      "nombre": "Construye-tu-propio-Belen-de-Navidad.png",
+      "url": "https://drive.google.com/file/d/1Bhv93F7emunbQzcww3yabPilRc2c13vm/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1Bhv93F7emunbQzcww3yabPilRc2c13vm&sz=w700",
+      "tipo": "image/png",
+      "fechaOrden": 1797374939380,
+      "fecha": "15/12/2026",
+      "nuevo": true,
+      "autora": "@a._manzano",
+      "instagram": "https://www.instagram.com/a._manzano/"
+    },
+    {
       "nombre": "GodsNews_Navidad_pagina-3-1086x1536.png",
       "url": "https://drive.google.com/file/d/1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1W3PZBZOlub09FGgRiHRX8uC3e0zppoaY&sz=w700",
@@ -1380,28 +1420,6 @@
       "nuevo": true,
       "autora": "@reyes_de_reli",
       "instagram": "https://www.instagram.com/reyes_de_reli/"
-    },
-    {
-      "nombre": "Cartas Reyes.pdf",
-      "url": "https://drive.google.com/file/d/14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=14h1NpFpB9pR1k8pyNp5qsPKVLQ-WVh2m&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796940661619,
-      "fecha": "10/12/2026",
-      "nuevo": true,
-      "autora": "@welenyreli",
-      "instagram": "https://www.instagram.com/welenyreli/"
-    },
-    {
-      "nombre": "BARCOS-RECORTABLES.pdf",
-      "url": "https://drive.google.com/file/d/1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=1RC5j7q16hx8IZNQyjNEbmsC0lS73QoKq&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1796744329432,
-      "fecha": "08/12/2026",
-      "nuevo": true,
-      "autora": "@a._manzano",
-      "instagram": "https://www.instagram.com/a._manzano/"
     }
   ]
 }
