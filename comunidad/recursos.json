@@ -365,7 +365,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796067237563,
           "fecha": "30/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 6ºEP.pdf",
