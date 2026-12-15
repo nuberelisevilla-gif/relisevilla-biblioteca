@@ -176,7 +176,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796054241373,
           "fecha": "30/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Decora_las_barbas_de_los_Reyes_Magos.pdf",
@@ -185,7 +185,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796054159335,
           "fecha": "30/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Bordes pizarra.pdf",
@@ -608,7 +608,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796054343560,
           "fecha": "30/11/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "CALENDARIO DE ADVIENTO ESTRELLAS MARIA.png",
