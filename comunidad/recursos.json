@@ -224,6 +224,15 @@
       "avatar": "https://drive.google.com/thumbnail?id=1hf6gSpHW1ZTq-UxngCZ6lcQvlFhZEOeH&sz=w400",
       "materiales": [
         {
+          "nombre": "Rodolfo.pdf",
+          "url": "https://drive.google.com/file/d/1IVWXNPFS-ZJV-FkQqa4-3UUrblJJWnfi/view?usp=drivesdk",
+          "miniatura": "https://drive.google.com/thumbnail?id=1IVWXNPFS-ZJV-FkQqa4-3UUrblJJWnfi&sz=w700",
+          "tipo": "application/pdf",
+          "fechaOrden": 1797417634774,
+          "fecha": "16/12/2026",
+          "nuevo": true
+        },
+        {
           "nombre": "Juegos adviento.pdf",
           "url": "https://drive.google.com/file/d/1ZvWX4egiAcuGUHg8X081M7Go-e1vcx4n/view?usp=drivesdk",
           "miniatura": "https://drive.google.com/thumbnail?id=1ZvWX4egiAcuGUHg8X081M7Go-e1vcx4n&sz=w700",
@@ -1290,6 +1299,17 @@
   ],
   "novedades": [
     {
+      "nombre": "Rodolfo.pdf",
+      "url": "https://drive.google.com/file/d/1IVWXNPFS-ZJV-FkQqa4-3UUrblJJWnfi/view?usp=drivesdk",
+      "miniatura": "https://drive.google.com/thumbnail?id=1IVWXNPFS-ZJV-FkQqa4-3UUrblJJWnfi&sz=w700",
+      "tipo": "application/pdf",
+      "fechaOrden": 1797417634774,
+      "fecha": "16/12/2026",
+      "nuevo": true,
+      "autora": "@belen_reli",
+      "instagram": "https://www.instagram.com/belen_reli/"
+    },
+    {
       "nombre": "Comic-navideno_-¡Ha-nacido-Jesus.png",
       "url": "https://drive.google.com/file/d/1KwBVIrnIUi-5_RYI55uB_sH8suNUSsSk/view?usp=drivesdk",
       "miniatura": "https://drive.google.com/thumbnail?id=1KwBVIrnIUi-5_RYI55uB_sH8suNUSsSk&sz=w700",
@@ -1409,17 +1429,6 @@
       "nuevo": true,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
-    },
-    {
-      "nombre": "Escenas de la Navidad 3D.pdf",
-      "url": "https://drive.google.com/file/d/12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_/view?usp=drivesdk",
-      "miniatura": "https://drive.google.com/thumbnail?id=12ycoK3TmWlzFixa5UZxHdfUehmqL1Ee_&sz=w700",
-      "tipo": "application/pdf",
-      "fechaOrden": 1797030963520,
-      "fecha": "12/12/2026",
-      "nuevo": true,
-      "autora": "@reyes_de_reli",
-      "instagram": "https://www.instagram.com/reyes_de_reli/"
     }
   ]
 }
