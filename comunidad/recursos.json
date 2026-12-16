@@ -815,7 +815,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796112507563,
           "fecha": "01/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "dijiste Sí.pdf",
