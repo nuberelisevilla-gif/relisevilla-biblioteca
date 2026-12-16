@@ -419,7 +419,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796164522957,
           "fecha": "01/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 5 AÑOS (1).pdf",
@@ -428,7 +428,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796164522166,
           "fecha": "01/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 4 AÑOS .pdf",
@@ -437,7 +437,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796164475234,
           "fecha": "01/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 4 AÑOS BN .pdf",
@@ -446,7 +446,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796164473446,
           "fecha": "01/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 3 AÑOS BN.pdf",
@@ -455,7 +455,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796164458070,
           "fecha": "01/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "REPASO MI NAVIDAD 3 AÑOS (1).pdf",
@@ -464,7 +464,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796164457622,
           "fecha": "01/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "3 AÑOS ADVIENTO BN.pdf",
