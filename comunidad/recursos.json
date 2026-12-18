@@ -347,7 +347,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796335218914,
           "fecha": "03/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "BELEN FLAMENCO PERSONAJES PRINCIPALES.pdf",
@@ -356,7 +356,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796335215551,
           "fecha": "03/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "BELEN FLAMENCO PERSONAJES SECUNDARIOS.pdf",
@@ -365,7 +365,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796335213152,
           "fecha": "03/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "TAPETE NAVIDAD 01.pdf",
