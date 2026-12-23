@@ -113,7 +113,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796744329432,
           "fecha": "08/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "La_Flota_de_la_Fe_tablero_actualizado.pdf",
@@ -122,7 +122,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796744327092,
           "fecha": "08/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "La-Inmaculada-Secundaria-03.jpg",
