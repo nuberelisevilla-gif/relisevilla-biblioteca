@@ -815,7 +815,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1796940661619,
           "fecha": "10/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Colorea con números.pdf",
