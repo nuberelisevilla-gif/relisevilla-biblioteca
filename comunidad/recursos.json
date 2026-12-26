@@ -707,7 +707,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1797030963520,
           "fecha": "12/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Adviento primer ciclo repasar y colorear.pdf",
