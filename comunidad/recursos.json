@@ -32,7 +32,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372177738,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "GodsNews_Navidad_pagina-2-1086x1536.png",
@@ -41,7 +41,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372177414,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "GodsNews_Navidad_pagina-4-1086x1536.png",
@@ -50,7 +50,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372177277,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "GodsNews_Navidad_pagina-1-1086x1536.png",
@@ -59,7 +59,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372177138,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Primaria_Navidad_01.png",
@@ -68,7 +68,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372119804,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Primaria_Navidad_02.png",
@@ -77,7 +77,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372119664,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Primaria_Navidad_02.png",
@@ -86,7 +86,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372103177,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Primaria_Navidad_01.png",
@@ -95,7 +95,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372102774,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "La-Navidad-en-mi-bolsillo_-cuento-acordeon.png",
@@ -104,7 +104,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797372102442,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "BARCOS-RECORTABLES.pdf",
@@ -1338,7 +1338,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372177738,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1349,7 +1349,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372177414,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1360,7 +1360,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372177277,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1371,7 +1371,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372177138,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1382,7 +1382,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372119804,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1393,7 +1393,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372119664,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1404,7 +1404,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372103177,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1415,7 +1415,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372102774,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1426,7 +1426,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797372102442,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     }
