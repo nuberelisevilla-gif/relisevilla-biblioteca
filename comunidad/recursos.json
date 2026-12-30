@@ -14,7 +14,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797374939527,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Construye-tu-propio-Belen-de-Navidad.png",
@@ -23,7 +23,7 @@
           "tipo": "image/png",
           "fechaOrden": 1797374939380,
           "fecha": "15/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "GodsNews_Navidad_pagina-3-1086x1536.png",
@@ -1316,7 +1316,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797374939527,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
@@ -1327,7 +1327,7 @@
       "tipo": "image/png",
       "fechaOrden": 1797374939380,
       "fecha": "15/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@a._manzano",
       "instagram": "https://www.instagram.com/a._manzano/"
     },
