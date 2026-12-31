@@ -230,7 +230,7 @@
           "tipo": "application/pdf",
           "fechaOrden": 1797417634774,
           "fecha": "16/12/2026",
-          "nuevo": true
+          "nuevo": false
         },
         {
           "nombre": "Juegos adviento.pdf",
@@ -1305,7 +1305,7 @@
       "tipo": "application/pdf",
       "fechaOrden": 1797417634774,
       "fecha": "16/12/2026",
-      "nuevo": true,
+      "nuevo": false,
       "autora": "@belen_reli",
       "instagram": "https://www.instagram.com/belen_reli/"
     },
